@@ -1,0 +1,107 @@
+# > topic | unit title | what you will be able to do | first principle
+# title | facts or pictures | practice lab (optional)
+> system | The road is shared | Know who uses the road and what they owe each other | A crash needs only one careless person, but it takes everyone to prevent one. That is why the Code covers people, vehicles, the road and the rules together.
+How the road system works | system-01 system-02 system-03 system-04 system-05 system-06
+A calm, clear mind | system-07 system-08 system-09 system-12 system-13
+People who need more care | system-10 system-11 system-14 system-19
+Children and the road | system-15 system-16 system-17 system-18
+> position | Your place on the road | Keep left, keep your lane and keep your distance | Two things cannot be in the same place at the same time. Every rule here gives each vehicle its own space.
+Moving off | position-01 position-02 position-03 position-04
+Keep to your side | position-05 position-06 position-07 position-08 position-09 position-10
+Meeting other vehicles | position-11 position-12 position-13 position-14 position-15
+A safe gap | position-16 position-17 position-18 position-19 | gap
+Lanes | position-20 position-21 position-22 position-23 position-24
+When someone overtakes you | position-25 position-26 position-27 position-28
+> junctions | Who goes first? | Solve any junction, circle or 4-way stop | At a junction, paths cross. If everyone knows the same order, nobody has to guess.
+Getting ready for a junction | junctions-01 junctions-02 junctions-03 junctions-04 junctions-25
+Give way to the right | junctions-13 junctions-08 junctions-20 junctions-19 | junction
+Stop and yield | junctions-22 junctions-23 junctions-14 junctions-18 | junction
+Traffic circles | junctions-10 junctions-11 junctions-12 | junction
+Never assume | junctions-05 junctions-06 junctions-15 junctions-16
+Robots, boxes and sirens | junctions-07 junctions-09 junctions-17 junctions-21 junctions-24
+> signs | Read any road sign | Tell what a sign wants from its shape and colour alone | Shape and colour speak before you can read the picture. Round gives an order, a triangle warns, a rectangle informs.
+Shapes and colours | signs-01 signs-02 signs-04 signs-05 signs-06 signs-08 signs-09 | signs
+Stop and yield signs | stop stopyield stop3 stop4 yield | signs
+More about stop signs | signs-10 signs-11 signs-12 signs-13 signs-14 signs-15
+Blue circles: you must | minspeed keepleft cyclesonly cyclesfeet buslane toll headlamp
+Red rings: you may not | speed100 noovertake nogoodsovertake nobuses noentry nohitch
+Limits and bans | axle height length width nohawkers nonoise
+Blue boards and red crosses | busreserve dualfreeway singlefreeway residential endtoll endheadlamp endfreeway
+Warning triangles | crossroad children railway stopahead yieldahead general flashspeed
+Finding your way | townsign bordersign direction3 signs-03 signs-07
+Small plates: when and where | s_time s_day s_night s_direction s_pay s_max s_distance
+Small plates: size and mass | s_mass s_engine s_goods10 s_abnormal s_danger s_construction s_delivery s_goods
+Small plates: who | s_bus s_minibus s_tour s_car s_taxi s_motorcycle s_cycle s_rickshaw
+Small plates: special vehicles | s_emergency s_police s_disabled s_authorised s_hov s_agric s_animal s_towed s_tram
+Vehicle sizes and other signs | signs-16 signs-17 signs-18 signs-19 signs-20 signs-21 signs-22 signs-23 signs-24
+> lights | Robots and road markings | Obey lights, lines and arrows without hesitating | A signal shares time: you go, then they go. A line shares space: this side is yours, that side is theirs.
+Red, amber, green | red amber green lights-01 lights-03 lights-04 lights-05 | robot
+Arrows and flashing amber | redleft redahead flashamber lights-02 lights-06 lights-07 | robot
+Do not beat the red | lights-08 lights-09 lights-10 lights-11 | robot
+Lines along the road | broken solid minebroken minesolid doublesolid lights-12 | lines
+Which line is yours? | lights-13 lights-14 lights-15 lights-16 lights-23 | lines
+Lines across the road | stopline zebra box lights-17 lights-18 lights-19
+Arrows and kerbs | yellowarrows whitearrows yellowkerb lights-20 lights-21 lights-22 lights-24
+> speed | Speed and stopping | Work out how far you need to stop | A moving car carries energy, and brakes must get rid of it all. Double the speed and there is four times as much.
+What a speed limit means | speed-01 speed-02 speed-03 speed-04 speed-05
+When to slow down | speed-06 speed-07 speed-08 speed-09 speed-10
+How far to stop | speed-11 speed-12 speed-13 speed-14 speed-15 speed-16 | stopping
+Fuel stops and pushing | speed-17 speed-18
+> overtaking | Overtaking | Decide when to pass, and when to wait | For a few seconds you are on the side that belongs to someone else. You must be able to see that it is empty, all the way there and back.
+Why, and on which side? | overtaking-03 overtaking-04 overtaking-05 overtaking-06 overtaking-07
+How to overtake | overtaking-08 overtaking-09 overtaking-12 overtaking-13 | overtake
+It is your decision | overtaking-01 overtaking-02 overtaking-10 overtaking-11
+Never overtake here: what you see | overtaking-14 overtaking-15 overtaking-16 overtaking-17 | overtake
+Never overtake here: places | overtaking-18 overtaking-19 overtaking-20 overtaking-21 | overtake
+> signals | Hand and police signals | Give and read every hand signal | Other people cannot read your mind. A signal tells them what you will do while there is still time to react.
+Signal early | signals-01 signals-02 signals-09 signals-10
+Your arm signals | handslow handright handleft handstop handpass bikeleft | signals
+Arm signals in words | signals-03 signals-04 signals-05 signals-06 signals-07 signals-08 | signals
+Police officer signals | polfront polback polboth polgo signals-11 signals-12 signals-13 | signals
+More police signals | signals-14 signals-15 signals-16 signals-22
+Tell the officer your way | tellleft tellahead signals-17 signals-18 signals-19 signals-20 signals-21
+> driver | The driver's duties | Know what the law asks before you turn the key | A licence is a promise to other people. You, your papers and your car must all be fit for the road.
+Licences and learners | driver-01 driver-02 driver-03 driver-04 driver-07 driver-09
+You and your papers | driver-05 driver-06 driver-08 driver-10 driver-11
+Belts, phones and crossings | driver-12 driver-18 driver-24
+Reversing | driver-13 driver-14 driver-15 driver-16 driver-17
+Towing and carrying people | driver-19 driver-20 driver-21 driver-22 driver-23
+> night | Night and bad weather | Drive by what your lights can show you | You can only avoid what you can see in time. When you see less, go slower.
+Lights on, lights down | night-01 night-08 night-09 night-05 | night
+Dazzled | night-04 night-06 night-07 night-16 | night
+Night journeys | night-02 night-03 night-10 night-11
+Rain, mist and glare | night-12 night-13 night-14 night-15
+> people | On foot, animals and passengers | Look after people outside and inside the car | A person has no bumper. The least protected road users need the most space.
+Walking on the road | people-01 people-02 people-03 people-05 people-10
+Crossing the road | people-04 people-06 people-07 people-08 people-09
+Scotch carts | people-11 people-12 people-18 people-20
+Animals on the road | people-13 people-14 people-15 people-16 people-17 people-19
+Good passengers | people-21 people-22 people-23 people-24 people-25 people-26 people-27
+> cycles | Bicycles and motor cycles | Know the rules on two wheels | Two wheels balance only while they are steady, and the rider has little protection. Being seen matters most.
+Where to ride | cycles-01 cycles-02 cycles-03 cycles-04 cycles-07
+Riding safely | cycles-05 cycles-06 cycles-08 cycles-10 cycles-26
+Loads and passengers | cycles-11 cycles-12 cycles-13
+Lights, bell and brakes | cycles-09 cycles-14 cycles-15 cycles-16 cycles-17
+Motor cyclists | cycles-18 cycles-19 cycles-20 cycles-21
+A safe motor cycle | cycles-22 cycles-23 cycles-24 cycles-25
+> incidents | Parking, breakdowns and trains | Stop safely, and act well when things go wrong | A stopped vehicle is an obstacle. Put it where others can see it and get past it.
+Where not to park | incidents-01 incidents-02 incidents-03 incidents-04 | parking
+Leaving your vehicle | incidents-05 incidents-06 incidents-07 incidents-08 | parking
+Breakdowns | incidents-09 incidents-10 heavy-12 | triangle
+After a collision | incidents-11 incidents-12 incidents-13 incidents-14
+First aid | incidents-15 incidents-16 incidents-17 incidents-18 incidents-19
+Road works | incidents-20 incidents-21 incidents-22 incidents-23
+Railway crossings | incidents-24 incidents-25 incidents-26 | drive
+> heavy | Heavy vehicles and motorcades | Share the road with the biggest vehicles | More mass needs more room to stop, to turn and to be seen.
+Driving a heavy vehicle | heavy-01 heavy-02 heavy-03 heavy-04 heavy-05
+Rules for trucks | heavy-06 heavy-07 heavy-08 heavy-09 heavy-10
+Being seen | heavy-11 heavy-12 heavy-13 | triangle
+Abnormal loads | heavy-14 heavy-15 heavy-16 heavy-17 heavy-18
+The escort | heavy-19 heavy-20 heavy-21 heavy-27
+The State Motorcade | heavy-22 heavy-23 heavy-24 heavy-25 heavy-26
+> vehicle | A roadworthy vehicle | Check a car the way an inspector does | Everything you ask of a car goes through four small patches of rubber. If a part is weak, your skill cannot help you.
+Fit for the road | vehicle-01 vehicle-02 vehicle-21 vehicle-05
+Steering, tyres and exhaust | vehicle-03 vehicle-04 vehicle-06 vehicle-07
+Seeing and being seen | vehicle-08 vehicle-09 vehicle-10 vehicle-11 vehicle-14
+Loads and belts | vehicle-12 vehicle-13 vehicle-18
+Trailers and our roads | vehicle-15 vehicle-16 vehicle-17 vehicle-19 vehicle-20

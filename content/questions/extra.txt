@@ -1,0 +1,36 @@
+x-01|a|What is the general speed limit in an urban area?|60 km/h|80 km/h|40 km/h|Towns have people, parked cars and junctions close together, so you need a short stopping distance.|1
+x-02|a|What is the maximum speed for light vehicles on a wide tar road?|120 km/h|100 km/h|140 km/h|At 120 km/h you already need about 130 metres to stop.|1
+x-03|a|What is the maximum speed for heavy vehicles on a highway?|80 km/h|100 km/h|120 km/h|A heavier vehicle takes longer to stop, so its limit is lower.|1
+x-04|a|How old must you be to drive a heavy vehicle?|18 years|16 years|17 years|Past papers give 18 for heavy vehicles and 16 for light ones.|2
+x-05|a|How old must you be to drive a motor omnibus?|25 years|21 years|18 years|Many lives depend on a bus driver, so more age and experience are asked for.|2
+x-06|a|How old must you be to drive a taxicab?|21 years, and medically fit|18 years, and medically fit|25 years, and medically fit|Carrying the public asks more of a driver than driving alone.|2
+x-07|a|How long is a public service vehicle driver's medical certificate valid?|12 months|18 months|5 years|Health changes, so it is checked every year.|2
+x-08|a|How many classes of driver's licence are there in Zimbabwe?|Five|Four|Six|Past papers count five classes.|2
+x-09|a|A motor vehicle is towing two trailers. How many breakdown triangles should it carry?|6|2|3|That is two for each of the three vehicles in the train.|3
+x-10|a|Which vehicle does not have to carry a fire extinguisher?|A motor cycle|A kombi without passengers|A car that is not yet registered|A motor cycle has no safe place for one.|3
+x-11|a|What are the colours of an L-plate?|Red on a white background|White on a red background|Red on a yellow background|The strong contrast is easy to see, so others can give a learner space.|1
+x-12|a|What are the colours of a private vehicle's registration plate?|Black on a yellow background|Black on a white background|Red on a white background|The colour shows at a glance what kind of vehicle it is.|2
+x-13|a|What does "converging lanes" mean?|Two lanes become one|One lane becomes two|Two lanes cross each other|Converge means come together, so be ready to merge.|2
+x-14|a|What does "diverging lanes" mean?|One lane becomes two|Two lanes become one|Two lanes stop at a robot|Diverge means move apart, so choose your lane early.|2
+x-15|a|What is a blind spot?|An area your mirrors do not show|An area with thick mist|The road straight ahead of you|A whole car can hide there, so turn your head before you move over.|1
+x-16|a|Your car starts to skid. What should you do about the brakes?|Release them|Press them harder|Pull up the handbrake as well|A rolling wheel can grip and steer. A locked wheel only slides.|2
+x-17|a|A rear tyre bursts while you are driving. What should you do?|Avoid braking and control the steering|Brake as hard as you can|Turn sharply off the road|Braking pulls the car to one side. Hold it straight and let it slow down.|2
+x-18|a|You are going down a long steep hill. Which gear helps to hold the car back?|A low gear|A high gear|Neutral|In a low gear the engine slows the wheels, so the brakes do not overheat.|1
+x-19|a|You park at the side of the road at night. Which lights do you leave on?|Side lights and tail lights|Headlamps on bright beam|No lights at all|Others must see your vehicle without being dazzled by it.|2
+x-20|a|What does "hazard perception" mean?|Reading a traffic situation early|Obeying only danger signs|Following a police officer's orders|The earlier you see trouble, the more time you have to act.|1
+x-21|a|You approach a bridge with flood water over it. What should you do?|Do not try to cross|Cross slowly in low gear|Cross quickly before it rises|You cannot see how deep or how strong the water is, and it can carry a car away.|1
+x-22|a|You stopped at a robot but your car is over the pedestrian lines. What should you do?|Stay where you are|Reverse behind the line|Drive on through|Moving either way now would surprise people walking around your car.|3
+x-23|a|What should you check on tyres before driving in the rainy season?|That they have good tread|That they are extra soft|That they are all the same age|Tread pushes water away, so the rubber can grip the road.|1
+x-24|a|What is the colour and shape of a warning triangle for a breakdown?|A red reflective triangle|A yellow reflective square|A white reflective circle|Red and reflective is seen early, even in headlights at night.|1
+x_lights|a|What does this sign warn of?|Robots (traffic lights) ahead|A robot that is out of order|A railway crossing ahead|Slow down early, because the light may be red when you reach it.|1
+x_twoway|a|What does this sign warn of?|Two-way traffic ahead|A one-way street ahead|Two lanes going your way|Vehicles will now be coming towards you, so keep left.|1
+x_hump|a|What does this sign warn of?|A hump in the road ahead|A dip in the road ahead|A steep hill ahead|A hump taken fast can lift the wheels and damage the car.|1
+x_dip|a|What does this sign warn of?|A dip in the road ahead|A hump in the road ahead|A river without a bridge|Water collects in a dip, and an oncoming car can be hidden in it.|2
+x_cyclist|a|What does this sign warn of?|Cyclists on the road ahead|A road for cyclists only|A road closed to cyclists|A triangle warns. Leave cyclists plenty of room.|2
+x_walk|a|What does this sign warn of?|Pedestrians ahead|A road closed to pedestrians|A path for pedestrians only|A triangle warns. Slow down and be ready to stop.|1
+x_works|a|What does this sign warn of?|Road works ahead|Children crossing ahead|Pedestrians ahead|Expect workers, machines and a lower speed limit.|1
+x_stones|a|What does this sign warn of?|Loose stones on the road|Rain ahead|A slippery wet road|Loose stones make tyres slide and can break a windscreen.|2
+x_narrow|a|What does this sign warn of?|The road or bridge ahead is narrow|The road ahead has two lanes|The road ahead is closed|There may not be room for two vehicles side by side.|2
+x_nouturn|a|What does this sign tell you?|You may not make a U-turn|You may not turn right|You must make a U-turn|Red ring and red bar: the movement shown is forbidden.|1
+x_noleft|a|What does this sign tell you?|You may not turn left|You may not turn right|You must turn left|Red ring and red bar: the movement shown is forbidden.|1
+x_nomoto|a|What does this sign tell you?|Motor cycles may not go beyond it|Motor cycles have right of way|Motor cycle parking|Red ring and red bar: the vehicle shown may not go in.|1

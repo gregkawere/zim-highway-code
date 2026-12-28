@@ -1,0 +1,350 @@
+# One fact per line:  id | page of the Highway Code | fact in our own words
+# Topics: system position junctions overtaking speed signals driver night people cycles heavy incidents signs lights vehicle
+system-01|5|The Code is not a traffic law manual. Some of it is law and some is good sense and courtesy, and neither kind is more important than the other.
+system-02|5|In Zimbabwe vehicles keep to the LEFT of the road. Visitors from keep-right countries must be on their guard.
+system-03|5|Every road user needs an intimate knowledge of the whole Code; studying only the part for your own class is not enough.
+system-04|5|The road traffic system has four elements: road users, the traffic environment, vehicles, and rules of the road and road traffic signs.
+system-05|5|Road users are drivers of motorised and non-motorised vehicles, pedestrians, cyclists, passengers, animal riders and drovers.
+system-06|5|The traffic environment is the road and its surroundings.
+system-07|5|Very few people can do two things well at the same time, so give the road your full attention and do not distract others.
+system-08|6|Do not use the road if you are in a temper, excited or upset. Develop a calm frame of mind.
+system-09|6|If someone behaves recklessly, control yourself and never retaliate. Do not make unnecessary noise or irritate others.
+system-10|6|Vehicles showing L plates are driven by learners and inexperienced drivers. Be wary of them and give them a chance.
+system-11|6|Be patient with old people, the blind and the infirm, and help them where possible.
+system-12|6|If you are not fit, keep out of complicated traffic. Narcotic drugs and alcohol impair judgement: stay off the road if under their influence.
+system-13|6|Never venture where you cannot see.
+system-14|6|The children sign (W308) warns of possible children near schools, playgrounds, sports fields or other places ahead.
+system-15|6|Set children a good and safe example, and encourage them to be careful when crossing and walking along the road.
+system-16|6|See that children leave for school in good time so they do not hurry or take risks.
+system-17|6|Children should play in safe places, not on the road or the pavement.
+system-18|6|Never wait for your children on the far side of the road. They may run across without checking for traffic.
+system-19|7|The self-propelled vehicle is the most lethal of road users, so its driver has a special responsibility to the less protected cyclist and pedestrian.
+position-01|7,27|Before you set your vehicle in motion, look around and under it for children and animals.
+position-02|7|Do not move out of a parking place until the road is clear or you are certain you can do so safely.
+position-03|8|Keep as near to the left of the road as possible, especially when driving slowly, unless you are about to overtake or turn right.
+position-04|8|Never drive on the crown (centre) of the road, and never travel on the wrong side of the road.
+position-05|8|The keep left sign (R103) tells you to pass only to the left of the obstacle where it is placed, as the arrow shows.
+position-06|8,28|You may go onto the opposite side of the road only when police, road markings or other traffic controls specially require it.
+position-07|8|If an obstacle such as a broken-down car blocks YOUR side of the road, wait and give way to oncoming traffic; do not pull out in front of it.
+position-08|9|Never cross to the opposite side when you cannot see far enough ahead to return to your well-left position in time.
+position-09|9,28|Do not cut blind corners. Keep well left on blind rises.
+position-10|9|Never cross to the opposite side at or approaching an intersection, railway level crossing, bridge or tunnel.
+position-11|10,28|When you meet oncoming vehicles, slow down and keep well to your own side.
+position-12|10,28|On strip roads, when meeting a vehicle, your right-hand (offside) wheels should be on the left-hand strip.
+position-13|10|Motor cyclists are entitled to use one strip of a strip road.
+position-14|10,28|On a narrow single-lane tarred road, when meeting a vehicle, move left so that your left-hand (nearside) wheels are on the gravel shoulder.
+position-15|10|An oncoming heavy vehicle may be pulling a trailer. Keep well clear until the whole train has passed.
+position-16|10|Try to anticipate what the driver in front will do. Watch for the stop-light and for hand, mechanical or light signals.
+position-17|11|Leave at least one vehicle length of gap for every 15 km/h of speed: 45 km/h = 3 lengths, 60 = 4, 75 = 5, 90 = 6.
+position-18|11|Increase the following gap in bad light and on wet or dirt roads.
+position-19|28|Use the 2-second rule to keep a safe following distance.
+position-20|11,28|Where lanes are marked, choose the proper lane for your route and stay in it until you have good reason to move.
+position-21|11|Do not cut in from one lane to another, even if traffic in your lane has slowed down.
+position-22|11|Before changing lane: make sure it is safe and will not inconvenience others, check following traffic, signal, be sure the signal was understood, and always check your blind spot.
+position-23|28|The lane-changing drill is Mirror, Blind Spot, Signal, Manoeuvre.
+position-24|28|On a road with two or more lanes in the same direction, keep left and move right only to overtake or to turn right.
+position-25|11,28|When a vehicle wants to overtake you, move carefully over to the left within your lane to give it the opportunity.
+position-26|12,28|Never accelerate while being overtaken. Keep a constant speed.
+position-27|11|Glance often in your rear-view mirror so you know when someone wants to overtake.
+position-28|11|If the way ahead is clear and there is enough space in front of you, you may signal that you are ready to be overtaken.
+junctions-01|12|Never act on last-minute decisions at a junction. It is better to overrun the junction and return to it.
+junctions-02|12,28|Decide what you will do at a junction early enough to take up your correct position.
+junctions-03|12|For a LEFT turn, be as far to the left of the road as possible.
+junctions-04|12|For a RIGHT turn, be as far to the right of YOUR side of the road as possible.
+junctions-05|12|Before entering a junction slow down, and stop if necessary, to give precedence to traffic that has the right of way.
+junctions-06|12,28|Do not enter a junction unless you have the right to enter AND it is safe to do so.
+junctions-07|13|It is an offence to overtake at a junction, unless: the side road has a stop or yield sign AND your road has more than two lanes; or a traffic signal or police officer controls traffic; or the other driver has signalled that he or she is turning.
+junctions-08|13,29|Never turn right in front of oncoming traffic.
+junctions-09|14|You must not enter a box junction until your exit road or lane is clear.
+junctions-10|14,29|At a traffic circle, always give precedence to traffic already circulating. It has absolute priority.
+junctions-11|14|You may enter a traffic circle ahead of circulating vehicles if you do not get in their way or make them brake to avoid you. You need not wait for the circle to empty.
+junctions-12|29|In a traffic circle, signal left just after you pass the exit before the one you want.
+junctions-13|14,29|At an uncontrolled intersection, give precedence to vehicles (including cycles) approaching from the road on your RIGHT.
+junctions-14|15|When you enter a major road from a minor road, give precedence to all cross traffic.
+junctions-15|15|Do not assume that another road user will give way just because they should.
+junctions-16|15|A red light, yield sign or stop sign gives nobody a right of way. It only takes away rights from the traffic facing it.
+junctions-17|15,36|A fire engine, ambulance or police vehicle using its siren or flashing beacon takes precedence over all traffic. Move out of its course, stop, and stay still until it has passed.
+junctions-18|28,51|At a 3-way or 4-way stop, stop, then wait until every vehicle that stopped before you has cleared the junction. The vehicle that stopped first goes first.
+junctions-19|29|The defensive driving technique for intersections is Know, Slow, Show and Go.
+junctions-20|29|Approach every intersection with extreme caution, knowing that there is no right of way.
+junctions-21|29,53|Traffic lights override all other signs and rules at a junction, except the signals of a police officer controlling traffic.
+junctions-22|48|At a STOP sign, stop immediately behind the stop line. If there is no line, stop where you will not interfere with other traffic. Give precedence to all other traffic until you can go safely.
+junctions-23|50|At a yield (give way) sign you need not necessarily stop, but you must give precedence to all other traffic until you can go safely.
+junctions-24|31,57|A vehicle turning left or right must yield to any pedestrian within the crossing.
+junctions-25|12|Do not move into position for a junction until you have taken all the precautions for changing lane, and signal if you intend to turn.
+overtaking-01|15|The overtaking prohibited sign (R214) forbids overtaking a vehicle travelling in the same direction for 500 metres beyond the sign.
+overtaking-02|16|Sign R215 forbids a goods vehicle to overtake another GOODS vehicle, for 500 metres beyond the sign.
+overtaking-03|16|Overtaking just for the sake of it can become an obsession. Overtake only with a good reason.
+overtaking-04|16,29|Overtake on the RIGHT.
+overtaking-05|16,29|You may pass on the left only if your side of the road has two or more lanes, or the driver ahead has signalled a right turn, and only if it is safe.
+overtaking-06|16,29|Never overtake on the road shoulder.
+overtaking-07|16|Do not pass on the left if the full width of the lane on your left is not clear.
+overtaking-08|17,29|Do not "jump" lanes. Make sure the road is clear.
+overtaking-09|17,29|Before moving out to overtake: see that the road ahead is clear, take the lane-changing precautions, warn the driver ahead, and be satisfied that you can pass without excessive speed or danger.
+overtaking-10|17,30|Never assume that the driver ahead will slow down for you.
+overtaking-11|17|You are responsible for overtaking safely. Encouraging signals from others do not relieve you of that.
+overtaking-12|17,30|The first step in overtaking is to move gradually into the proper position well before you start to pass, while checking your mirror.
+overtaking-13|17|When clear: check blind spot, signal right, move into the right lane, accelerate and pass, then ease gently back to the left. Do not hog the road ahead of the vehicle you passed.
+overtaking-14|17,30|Never overtake in the face of oncoming traffic.
+overtaking-15|17,30|Never overtake where road markings or another traffic control forbid it.
+overtaking-16|17,30|Never overtake when visibility is bad (dust, rain, mist, smoke) or on or approaching blind corners, curves or rises.
+overtaking-17|17,30|Never overtake a vehicle that has slowed down or stopped to let pedestrians or other traffic pass.
+overtaking-18|17,30|Never overtake on or approaching bridges, flyovers, tunnels or where the road narrows.
+overtaking-19|17,30|Never overtake on or approaching a railway level crossing.
+overtaking-20|17,30|Never overtake at a pedestrian crossing.
+overtaking-21|30|Never overtake when approaching a road junction (page 13 lists the few exceptions).
+speed-01|18,30|Speed limits are the MAXIMUM speeds the law allows. They are not necessarily safe speeds at all times.
+speed-02|18,30|Speed limits in Zimbabwe are in kilometres per hour (km/h), and the signs do not have to state the unit.
+speed-03|18|A speed limit sign (R201) sets the limit for the road beyond the sign.
+speed-04|18|A de-restriction sign (red cross over a sign) means you no longer have to obey the message shown under the cross.
+speed-05|18,30|Adjust your speed to suit weather, light, road, traffic, your vehicle and your ability to control it.
+speed-06|18|Reduce speed at night and dusk, and in rain, mist, smoke, wind or dust.
+speed-07|18,32|If dazzled by bright sunlight, slow down and stop if necessary. Sun visors and sunglasses help.
+speed-08|19|Reduce speed approaching an intersection, at a level crossing or bridge, and on narrow winding roads even if you know them well.
+speed-09|19|Reduce speed when you meet another vehicle on a narrow or strip road.
+speed-10|19|Reduce speed approaching school entrances and exits, pedestrian crossings, and where there are or may be animals.
+speed-11|19|High speed increases the chance of skids, roll-overs and serious injury, and gives you less chance to escape.
+speed-12|19|The average driver takes about half a second to start braking after registering danger.
+speed-13|cover,19|At 40 km/h: reaction distance 5.6 m, braking distance 12.4 m, total stopping distance 18 m.
+speed-14|cover,19|At 60 km/h: reaction distance 8.3 m, braking distance 27.7 m, total stopping distance 36 m.
+speed-15|cover,19|At 120 km/h: reaction distance 16.7 m, braking distance 113.3 m, total stopping distance 130 m.
+speed-16|cover,19|Total stopping distance is reaction distance plus braking distance. Double the speed and the reaction distance doubles but the braking distance is about four times as long.
+speed-17|19|When refuelling: switch off the engine, do not smoke or strike matches at the pumps, and do not use a cellphone at the filling station.
+speed-18|19,31|The law does not allow you to push another vehicle with your vehicle.
+signals-01|19|Signalling does not give you the right to carry out your intention. You must be sure it is safe.
+signals-02|19|Signal well before you brake. It is no use signalling what you are already doing.
+signals-03|20|"I am going to slow down": extend the right arm, palm turned downwards, and move the arm slowly up and down with a loose wrist.
+signals-04|20|"I am going to turn right": extend the right arm straight out, rigid and horizontal, palm turned to the front.
+signals-05|20|"I am going to turn left": extend the right arm and rotate it from the shoulder in an ANTI-CLOCKWISE direction.
+signals-06|20|On a two-wheeled vehicle you may signal left by extending the left arm horizontally, palm facing forward. Use the right arm for right turns.
+signals-07|20|"I am going to stop": extend the right arm with the forearm and hand vertical, palm turned to the front.
+signals-08|21|To tell following traffic it may overtake you on the right: extend the right arm and hand below shoulder level and move them backwards and forwards.
+signals-09|21|You may signal with direction indicators, but see that they work and that they return to neutral after your turn.
+signals-10|21|Signal at least 50 metres before you turn in ordinary city traffic, and at least 100 metres before you turn at high speed on a main road.
+signals-11|59|A police officer's signals override all other signs and signals.
+signals-12|59|When a police officer has stopped you, do not move on or filter left until signalled to, even if the officer has lowered his or her arm.
+signals-13|59|Before you proceed on a police signal, make sure the officer is signalling to YOU.
+signals-14|59|Police signal: right arm raised, palm facing you, stops traffic from the front.
+signals-15|59|Police signal: officer with back to you and one arm stretched out sideways stops traffic from behind.
+signals-16|59|Police signal: one arm raised and the other stretched out sideways stops traffic from both front and rear.
+signals-17|59|When approaching an officer directing traffic, show the officer what you intend to do by giving the correct signal.
+signals-18|60|To tell a police officer you wish to turn left, point your hand to the left, clearly enough to be seen.
+signals-19|60|To tell a police officer you wish to go straight on, raise your hand towards your shoulder and move your forearm well forward and back in a vertical plane.
+signals-20|60|To tell a police officer you wish to turn right, give the normal "I am going to turn right" signal.
+signals-21|60|Avoid speaking to a police officer controlling traffic. It distracts the officer and may cause obstruction or danger.
+signals-22|60,31|Do not sound your hooter in an offensive manner. Use the horn only for safety purposes.
+driver-01|21,27|You must have a valid Zimbabwean or other recognised driver's licence to drive.
+driver-02|21|A learner's licence is issued only after you pass a test on the rules of the road and the traffic signs and signals.
+driver-03|21,27|A learner must always be accompanied by a fully-licensed driver, except on certain vehicles that only have a seat for the driver.
+driver-04|21|On a learner's licence you may not carry a passenger on an auto-cycle or motor cycle.
+driver-05|21|Even a fully-licensed driver still has much to learn. Be particularly careful while gaining experience.
+driver-06|21,27|Your vehicle must be registered, licensed and insured against death and injury to third parties.
+driver-07|27|You must be at least 16 years old to obtain a Zimbabwean driver's licence.
+driver-08|27|Drivers of Public Service Vehicles (PSV) must meet certain additional requirements.
+driver-09|27|A vehicle driven on a learner's licence must display a visible L-plate of the size and colours the law prescribes.
+driver-10|27|Make sure your vehicle is roadworthy.
+driver-11|27|Do not drive if you feel physically or mentally unfit, or under the influence of alcohol or other drugs.
+driver-12|28|Always wear your seatbelt, and see that your passengers wear theirs where available.
+driver-13|30|Avoid reversing as much as possible. If you must, choose an appropriate place, and never reverse into a busy road.
+driver-14|30|Before reversing use all mirrors, check the blind spots, and check for pedestrians, cyclists and obstructions behind you.
+driver-15|30|Reverse slowly, checking all around, looking mainly through the REAR WINDOW.
+driver-16|31|When you reverse and turn, the front of your vehicle will swing out.
+driver-17|31|If necessary, get someone reliable to direct you when reversing.
+driver-18|31|You must not hold any communication device while driving.
+driver-19|31|You must not tow a vehicle with a net mass greater than that of the towing vehicle.
+driver-20|31|The distance between a towing vehicle and the towed vehicle must not exceed 4 metres.
+driver-21|32|Do not carry so many passengers that they cramp the driver or overload the vehicle.
+driver-22|32|Nobody may ride on bumpers, bonnets, mudguards, sides or any part of the vehicle except the seats.
+driver-23|32|Passengers are generally not allowed in goods vehicles. If permitted in an open vehicle, they must be under strict control and stay seated while it moves.
+driver-24|31,57|At a zebra crossing (black and white stripes, away from junctions) stop and give precedence to any pedestrian crossing or intending to cross.
+night-01|31|Your headlights MUST be on between 5.30 pm and 6.30 am.
+night-02|31|Avoid night driving as much as possible.
+night-03|31|Do not use anything that obscures your vision at night unless it was prescribed for night vision.
+night-04|31|If dazzled by oncoming headlights, cast your eyes slightly to the LEFT, and slow down or stop if necessary. Do not retaliate.
+night-05|31|You may remind an oncoming driver to dip by quickly flicking your own lights up and down ONCE.
+night-06|31|At night, drive so that you can stop well within the distance lit by your headlamps. Dipped lamps do not let you see very far.
+night-07|31|A single headlight might be a cycle, but it could also be a motor vehicle. Keep clear.
+night-08|31|Dip your lights before they shine into the eyes of oncoming drivers.
+night-09|32|Always dip your lights for oncoming traffic, for the vehicle in front of you, for a traffic officer directing traffic, and where street lighting is adequate.
+night-10|32|If you must stop on the open road at night, get right off the road. If you cannot, pull as far left as possible and use your park lights.
+night-11|32|Avoid long night journeys because of fatigue. If sleepy, pull off the road, stop and rest.
+night-12|32|Avoid driving in adverse weather if possible, and use headlights when visibility is limited.
+night-13|32|Use fog lights where available and switch them off when visibility improves.
+night-14|32|In adverse weather keep a longer following distance than in normal conditions.
+night-15|32|In sun glare use sun visors and sunglasses.
+night-16|31|At night, an oncoming vehicle may be pulling a trailer. Keep well clear until the whole train has passed.
+people-01|22|Pedestrians should use the pavement or a suitable verge where there is one.
+people-02|22|With no pavement or verge, pedestrians walk on the RIGHT side of the road, facing oncoming traffic.
+people-03|22|Pedestrians should be ready to walk in single file on narrow roads or in poor light.
+people-04|22|Pedestrians should use designated crossing points. Where there are none, cross on a straight stretch when it is safe, and always yield to vehicles.
+people-05|22|At night or in failing light pedestrians should wear bright clothing or reflective material.
+people-06|22|Do not let young children onto the road alone. Hold their hands firmly and keep between them and the traffic.
+people-07|22|Do not cross in front of a stationary vehicle or behind a reversing vehicle.
+people-08|22|It is very dangerous to cross in front of a bus, and equally dangerous to cross too close behind it.
+people-09|22|Passengers who get off a bus should wait for the bus to move off before crossing the road.
+people-10|22|Pedestrians should not use cellphones when crossing or walking along the road, and must not get onto or hold on to a moving vehicle.
+people-11|22|Animal-drawn vehicles should not obstruct traffic and should keep left unless turning right.
+people-12|22|Animal-drawn vehicles should have two white retro-reflectors at the front and red retro-reflectors at the rear. Their drivers should always wear reflectors.
+people-13|22|Animal riders and the animals they ride should always wear reflectors.
+people-14|23|Keep herded animals under control. It is safer not to move them after dark; if you do, wear reflective clothing.
+people-15|23|When leading or herding animals, always fly red warning flags. Adults should do this work.
+people-16|23|Keep dogs on a leash when walking them on the road.
+people-17|23|Animals being transported must be adequately restrained.
+people-18|23|Animal-drawn vehicles must not be driven on cycle tracks.
+people-19|23|Animals must not graze on any road with a bituminous (tarred) surface 6 metres or more in width, and must not stray on any road.
+people-20|23|Animal-drawn vehicles must always have reins and a leader, and must not be left unattended.
+people-21|33|Passengers must wear a safety belt if fitted. Only holders of valid medical exemption certificates are exempt.
+people-22|33|Use child restraints where they are fitted.
+people-23|33|Passengers must not throw litter through the window. Dispose of it properly after getting off.
+people-24|33|Passengers must not distract the driver, hang out of windows, or take hold of the steering.
+people-25|33|Do not board a long-distance bus as a standing passenger.
+people-26|33|Do not board public service vehicles at undesignated points.
+people-27|33|Passengers should always get off on the near side (LEFT), and never while the vehicle is moving.
+cycles-01|24|Where lanes are marked, a cyclist rides on the left side of the appropriate lane. With no lanes, ride on the left side of motor traffic.
+cycles-02|24|Cyclists should keep a regular course, not weave through traffic, and not ride between stationary vehicles to get ahead.
+cycles-03|24|Never ride more than two abreast. Single file is much safer.
+cycles-04|24|Wheel your cycle out of a gate and across the sidewalk before mounting; do not ride across.
+cycles-05|24|Cyclists must not hold on to other cyclists or vehicles, and should avoid towing or being towed.
+cycles-06|24|Cycle-clips stop long trousers from catching in the machine. Sit only on the saddle.
+cycles-07|24,25|Where a cycle track is provided, cyclists must use it and may not use the road.
+cycles-08|24|Cyclists should always wear a securely fastened crash helmet of the correct size, and must wear reflective clothing.
+cycles-09|24|At night a cycle must have a white front light lit, and may have one or more red lamps at the rear.
+cycles-10|24|Keep both hands on the handlebars except when signalling or changing gear, and keep both feet on the pedals.
+cycles-11|24|Pedal cyclists must not carry a load or passenger of more than 40 kilograms.
+cycles-12|25|Cyclists under the age of 16 must not carry passengers.
+cycles-13|25|Loads on a cycle must not project more than 60 cm in front of the wheels, 90 cm behind, or 30 cm on either side.
+cycles-14|25|A bell in good working order is the only warning device a pedal cycle may carry. Place it so you can ring and brake at the same time.
+cycles-15|25|A pedal cycle must show red reflective material on the rear mudguard, as near the bottom as possible. An extra red tail-light is strongly recommended.
+cycles-16|25|The red reflective material must be at least 35 mm wide with at least 4000 square millimetres visible.
+cycles-17|25|A pedal cycle with only one rear wheel must have two brakes, working on the front and rear wheels.
+cycles-18|26|Motor cyclists AND their passengers must always wear crash helmets that comply with regulations and are securely fastened.
+cycles-19|26|A motor cycle may carry only one passenger on the pillion, seated astride, and foot rests are necessary. A side car may carry at most two passengers.
+cycles-20|26|A motor cycle must have not more than two headlamps, at least one tail lamp and one rear stop light. A side car must have at least one tail lamp.
+cycles-21|26|Motor cycles need effective silencers, and riders should avoid noisy acceleration.
+cycles-22|26,27|Keep a motor cycle in good condition: effective brakes, no slack in bearings, no missing or loose spokes, chain sufficiently taut.
+cycles-23|27|A motor cycle must have indicators, a stop light and a red reflex reflector.
+cycles-24|27|A motor cycle of 350 cubic centimetres or more must be fitted with crash bars.
+cycles-25|27|A motor cycle needs a red tail light and a white front light at night.
+cycles-26|24|In windy weather a cyclist should be ready for sudden gusts that may cause a swerve.
+heavy-01|33|Heavy vehicles are harder to handle because of extra mass and length, so leave more space in which to pull up.
+heavy-02|33|No vehicle may tow more than three trailers. Trailers and caravans tend to sway, so take care when overtaking.
+heavy-03|33|Loads must be secured and must not stick out dangerously, and heavy vehicles must not be overloaded.
+heavy-04|33|Heavy vehicles towing a drawbar must have safety chains fitted.
+heavy-05|33|A load or trailer may mean you must adjust your headlights. Distribute weight properly to avoid swerving, snaking or loss of control.
+heavy-06|33|Pick-up trucks and other commercial vehicles must display their gross and net mass in kilograms.
+heavy-07|33|Haulage trucks must not pass through or park in the CBD unless authorised.
+heavy-08|33|Heavy vehicles must not be parked on the road verge or in residential areas. Along the highway they must be completely off the road.
+heavy-09|34|Heavy vehicles carrying dangerous goods must be appropriately labelled.
+heavy-10|34|A trailer is a vehicle, so all rules for other vehicles apply to it.
+heavy-11|34|A heavy vehicle needs at least: a red and yellow chevron at the rear, two white reflective strips at the front, and yellow reflective strips at the sides.
+heavy-12|34|Red reflective triangles must be placed not less than 30 m and not more than 50 m behind AND in front of a stationary broken-down vehicle, on the same side of the road as the vehicle.
+heavy-13|34|Heavy motor vehicles must have height markers at the front and rear.
+heavy-14|34|An abnormal load vehicle (ALV) must always be under escort and must not be on the road between 6 pm and 6 am.
+heavy-15|34|An ALV must be labelled "ABNORMAL LOAD" in red, with red flags at its front and rear corners, flashing amber beacons, and headlamps always on.
+heavy-16|34|An ALV may take up more than one lane and usually drives in the centre of the road.
+heavy-17|34|Never overtake an ALV unless the rear escort signals you to or the road ahead is clear.
+heavy-18|35|Do not hog the road in front of an ALV on a steep descent, because its load tends to push it forward.
+heavy-19|35|When an ALV escort is in sight, pull off the road, let it pass and proceed when safe.
+heavy-20|35|An escort vehicle displays a board reading "ABNORMAL LOAD VEHICLE AHEAD", red flags and an amber beacon. Always obey its instructions.
+heavy-21|35|If you see an escort vehicle on a blind rise or sharp curve, slow down and prepare to pull off the road.
+heavy-22|35|State Motorcade (siren or blue flashing lights), one lane or no lanes in your direction: stop at the extreme left of the road.
+heavy-23|35|State Motorcade, two lanes in your direction: stop at the extreme left if in the left lane, or next to any vehicle on your left if in the right lane.
+heavy-24|35|State Motorcade, more than two lanes in your direction: stop in a safe position, which may include a lane reserved for right-turning traffic.
+heavy-25|35|If you are stopped at a controlled intersection when the State Motorcade comes, stay still until a police officer signals you on or the motorcade has passed.
+heavy-26|36|For the State Motorcade, do not stop in a dangerous place such as a bridge, and never try to overtake or join the motorcade.
+heavy-27|36|Racing belongs on a racing circuit. On public roads racing vehicles must obey the same rules as others.
+incidents-01|36|Do not stop suddenly except in an emergency. Give the stop signal in good time.
+incidents-02|36|Do not stop or park opposite or alongside a traffic refuge, road works, stationary vehicles or other obstacles.
+incidents-03|36|Do not stop or park on or near an intersection, corner, bridge, subway or blind rise, or on the carriageway of a road outside an urban area.
+incidents-04|36|Do not stop or park at or near a pedestrian crossing or bus stop, or where you would obstruct traffic or hide traffic signs.
+incidents-05|36|Do not leave a parked vehicle unattended with the engine running.
+incidents-06|36|When parking, use the handbrake and take precautions to stop the vehicle from moving.
+incidents-07|36|Do not open a door until the vehicle is stationary and it is safe. The proper exit is by the nearside (left) doors.
+incidents-08|37|Parallel parking: drive forward alongside the car in front of the space, reverse in at an angle, straighten up, then move forward to centre the car in the bay.
+incidents-09|37|After a breakdown get the vehicle off the road if possible, and use hazard lights and warning triangles.
+incidents-10|37|When passing the scene of a collision, do not be distracted or slow down unnecessarily.
+incidents-11|37|If you are involved in a collision you must stop immediately and see whether anyone was killed or injured.
+incidents-12|37|If anyone is injured give all the help you can. If anyone was killed take reasonable steps to guard the body.
+incidents-13|37|After a collision give your name and address, and the vehicle owner's, to anyone with reasonable grounds to ask.
+incidents-14|37|If you do not give your particulars after a collision, report it to the police as soon as reasonably practicable and in any case within 24 hours.
+incidents-15|38|First aid on the road, do: warm and comfort casualties and reassure them.
+incidents-16|38|First aid on the road, do not: move casualties, remove a motor cyclist's helmet, or give anything to eat or drink.
+incidents-17|38|DRABC means Danger, Response, Airway, Breathing, Compressions. It is for people trained in first aid.
+incidents-18|38|DRABC: first check that YOU are not in danger, then check the casualty for movements.
+incidents-19|38|DRABC: check breathing for up to 10 seconds. If there is no pulse, give chest compressions.
+incidents-20|38|At road works do not exceed any temporary speed limit, and look for additional signs after the "Road Works Ahead" sign.
+incidents-21|38|Where lanes are restricted at road works, merge in turn. Do not drive through an area marked off by traffic cones.
+incidents-22|38|Take extra care near cyclists and motor cyclists at road works, as they could skid on grit, mud or debris.
+incidents-23|38|At road works concentrate on the road ahead, not the works, and keep a safe distance as there may be queues.
+incidents-24|39|At a railway level crossing reduce speed. If you have to stop, stop at least 3 metres from the track, or immediately behind the stop line where there is one.
+incidents-25|39|Never drive onto a level crossing until the road is clear, and never race a train to a crossing.
+incidents-26|39|If a train has stopped near a crossing with double or multiple tracks, look and listen for another train hidden from view.
+signs-01|39|Road traffic signs are in three classes: Class I road signs, Class II road markings, Class III road traffic signals.
+signs-02|39|Road signs (Class I) are divided into regulatory, warning and guidance signs.
+signs-03|39|Road markings are divided into regulatory, warning and guidance markings. Road traffic signals are regulatory or warning signals.
+signs-04|40|Command signs are round and blue with white symbols. The road user shown must use that lane, and no other road user may use it.
+signs-05|40|Prohibition signs are round with a red border, and forbid the road user shown to go beyond the sign.
+signs-06|40|Reservation signs are blue rectangles. They reserve a lane or parking area for the road user shown, and all others may not use it.
+signs-07|41|Exclusive secondary signs are used only with primary signs. They qualify the meaning of the primary sign.
+signs-08|46|Most warning signs are triangular. They warn about the layout of the road, dangers and regulatory signs ahead.
+signs-09|47|Guidance and informative signs show destinations and other useful information.
+signs-10|49|The stop sign (R1) is red with white border and letters, eight-sided.
+signs-11|49|You must stop with the front of your vehicle in line with the stop sign, or immediately behind the stop line if there is one.
+signs-12|49|When a scholar patrol holds out a stop sign, stop and stay still until the sign is no longer held out.
+signs-13|49|A stop sign may be used at a railway crossing, together with a railway warning sign.
+signs-14|49|A stop sign may be used where a traffic officer or customs official stops vehicles. Do not go until that official directs you.
+signs-15|50|At a stop/yield sign (R1.2): to go straight or right you must stop as at a stop sign; to go left you yield to traffic from your right.
+signs-16|51|The yield sign (R2) is an upside-down triangle with a red border and a white centre.
+signs-17|51|At a yield sign where the road crosses a railway line, yield to rail traffic.
+signs-18|42|A bus is designed to carry more than 16 persons including the driver.
+signs-19|42|A motor car, or motor car taxi, carries up to 9 persons.
+signs-20|42|A minibus carries more than 9 but not more than 16 persons including the driver.
+signs-21|43|A midi bus carries more than 16 but not more than 35 persons.
+signs-22|43|A goods vehicle is a motor vehicle designed or adapted to carry goods. Goods are any movable property.
+signs-23|43|An abnormal vehicle is one that operates under a permit.
+signs-24|6,9,39|Warning signs have a red triangle border, a white background and a black symbol.
+lights-01|53|Red: stop. Green: you may go. Amber: stop, unless you are too close to the intersection to stop safely; then clear the intersection.
+lights-02|53|You may follow a green arrow in the direction it points.
+lights-03|53|When approaching traffic lights, be in the correct lane for your course and be ready to stop gently.
+lights-04|54|On red no vehicle facing the signal may cross the stop line, unless a green arrow allows it.
+lights-05|54|On green you may go straight, left or right with due care, unless a regulatory sign forbids that movement.
+lights-06|55|Amber alone or flashing, not part of a sequence: cross the stop line with caution and give precedence to traffic from the road on your RIGHT.
+lights-07|55|Green arrow lit with a red light: you may go the way the arrow points, but give precedence to other traffic within the intersection.
+lights-08|55|It is an offence to enter a light-controlled intersection in a straight-ahead lane if you are unlikely to get through without having to stop.
+lights-09|55|When you move off on green, give consideration to pedestrians still crossing and stop if necessary.
+lights-10|55|Trying to "beat the red" breaks the law and is among the most dangerous things you can do on the road.
+lights-11|55|A flashing yellow light draws attention to a danger warning sign, regulatory sign or signal, or on its own warns you to be cautious.
+lights-12|56|Lines along the road are usually white and may not be straddled.
+lights-13|56|You may cross a broken (dotted) centre line, but only when you are satisfied it is safe.
+lights-14|56|You may not cross a continuous centre line. It is a punishable offence.
+lights-15|56,57|When a broken and a continuous line run side by side, obey the line on YOUR side of the road.
+lights-16|57|Two continuous lines side by side, or separated by a broken line: no vehicle may cross them or drive to the right of them.
+lights-17|57|A continuous line across your lane is a stop line. Do not cross until you have done what the sign or signal requires.
+lights-18|57|Zebra crossings are alternate wide black and white stripes, placed away from intersections, with advance warning signs.
+lights-19|57|At a zebra crossing the driver must give way to the pedestrian, unless a light or police officer controls the crossing.
+lights-20|58|Yellow road arrows are REGULATORY. White road arrows are INFORMATIVE.
+lights-21|58|Where direction arrows are shown between lines on the road, you must obey them.
+lights-22|58|Parking bays are often marked in white. YELLOW kerb or pavement markings mean a parking or stopping prohibition or restriction.
+lights-23|56|On hills and bends a continuous white line keeps vehicles on their proper sides where drivers cannot see far enough.
+lights-24|56,58|Road markings emphasise regulations, indicate the course to follow, and guide drivers into the proper use of lanes.
+vehicle-01|60|It is against the law to drive an unroadworthy vehicle.
+vehicle-02|61|Have your vehicle inspected regularly so faults are corrected early. Vehicle Inspection Depots do a thorough inspection for a nominal fee.
+vehicle-03|61|The steering wheel must not have more than 45 degrees of free play.
+vehicle-04|61|Tyres need a tread depth of at least 1 mm and correct inflation, as the manufacturer specifies.
+vehicle-05|61|Hard braking, fast cornering and rapid acceleration damage tyres.
+vehicle-06|61|Exhaust gases are odourless but poisonous. Beware of leaks, and have an efficient silencer.
+vehicle-07|61|See that your hooter works, but use it only when absolutely necessary.
+vehicle-08|62|If the central mirror does not give a clear view behind (towing or loaded), you need both left- and right-hand wing mirrors.
+vehicle-09|62|Keep windscreen and windows clean and wipers working. Do not put stickers on the glass that block your view.
+vehicle-10|62|Front indicators must be white or amber. Rear indicators must be red or amber.
+vehicle-11|62|Reflectors must be white at the front and red at the rear.
+vehicle-12|62|A load projecting behind must be marked with a red cloth by day and a red lamp or red reflective material at night.
+vehicle-13|62|Safety belts are compulsory in cars registered on or after 1 January 1980.
+vehicle-14|62|Headlamps must be correctly adjusted and the dipping mechanism must work.
+vehicle-15|63|A trailer must be securely attached, with safety chains fitted in addition to the draw-bar.
+vehicle-16|63|A towed vehicle shows a reflective white "T" at the front on the extreme right, and a red reflective "T" at the rear on the right.
+vehicle-17|63|All trailers except light two-wheeled ones must have adequate brakes. Without overrun or towing-vehicle brakes, someone must ride on the trailer to work them.
+vehicle-18|63|Broken, splayed, worn or leaking suspension parts must not be used.
+vehicle-19|64|Steel wheels, bare rims and wheel chains permanently damage tarred roads. Spilt petrol and oil also harm them.
+vehicle-20|64|Report vandalism of roads and road signs to the authorities.
+vehicle-21|61|Use vehicle parts and safety belts approved by a recognised standards body.

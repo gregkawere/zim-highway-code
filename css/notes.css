@@ -1,0 +1,2 @@
+.notes section{margin-top:34px}.notes section>ul:not(:only-child) li{margin:0}.notes section:not(.book) li{padding:8px 0;border-bottom:1px solid var(--line);max-width:66ch}.notes li small{color:var(--soft)}
+.notes nav ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:2px 18px;margin-top:18px}.notes nav a{display:block;padding:8px 0;font-weight:700}.why{color:var(--copper);font-weight:700;margin:6px 0 4px;max-width:62ch}

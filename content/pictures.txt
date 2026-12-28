@@ -1,0 +1,103 @@
+# id | page | group | meaning in one line | what the picture shows
+stop|49|control|Stop, and go only when it is safe|Red eight-sided sign with STOP in white
+stopyield|50|control|Stop if going straight or right; yield if turning left|Stop sign above a yield triangle with a left arrow
+stop3|50|control|3-way stop: vehicles go in the order they stopped|Stop sign with a small red plate showing 3
+stop4|51|control|4-way stop: vehicles go in the order they stopped|Stop sign with a small red plate showing 4
+yield|51|control|Give way to all other traffic; stop only if you need to|Upside-down triangle, red border, white centre
+minspeed|52|command|Minimum speed of 50 km/h|Round blue sign with white 50
+keepleft|8|command|Pass only to the left of the obstacle|Round blue sign with a white arrow pointing down to the left
+cyclesonly|25|command|For pedal cycles only|Round blue sign with a white bicycle
+cyclesfeet|26|command|For pedal cyclists and pedestrians only|Round blue sign with a white bicycle and a white walking person
+buslane|40|command|Buses must use this lane, and nobody else may|Round blue sign with a white bus
+toll|45|command|Toll road|Round blue sign with a large white T
+headlamp|45|command|Headlamps must be on|Round blue sign with a white headlamp
+speed100|18|prohibition|Speed limit of 100 km/h beyond this sign|Round white sign, red border, black 100
+noovertake|15|prohibition|No overtaking for 500 metres|Round sign, red border, two cars side by side, red diagonal line
+nogoodsovertake|16|prohibition|Goods vehicles may not overtake other goods vehicles for 500 metres|Round sign, red border, two trucks side by side, red diagonal line
+nobuses|40|prohibition|No buses beyond this sign|Round sign, red border, black bus, red diagonal line
+nohawkers|45|prohibition|No hawkers|Round sign, red border, a person selling at a table under an umbrella, red diagonal line
+nonoise|45|prohibition|No excessive noise|Round sign, red border, an old-fashioned bulb horn, red diagonal line
+nohitch|46|prohibition|No hitch-hiking|Round sign, red border, a hand with the thumb out, red diagonal line
+noentry|58|prohibition|No entry|Round red sign with a white bar across it
+axle|43|prohibition|Axle mass load may not be more than 2 tonnes|Round sign, red border, 2 t above an arrow pressing on an axle
+height|45|prohibition|No vehicles higher than 4.42 metres|Round sign, red border, 4.42 between arrowheads above and below
+length|45|prohibition|No vehicles longer than 15 metres|Round sign, red border, a truck above 15 m between arrowheads at the sides
+width|45|prohibition|No vehicles wider than 2.1 metres|Round sign, red border, 2.1 m between arrowheads at the left and right
+busreserve|40,52|reservation|This lane or parking area is reserved for buses|Blue rectangle with a white bus above a large R
+dualfreeway|46|reservation|Dual carriageway freeway|Blue rectangle with a two-road freeway and bridge symbol
+singlefreeway|46|reservation|Single carriageway freeway|Blue rectangle with a one-road freeway and bridge symbol
+residential|46|reservation|Residential area|Blue rectangle with a house, a car, a walking person and a child playing
+endtoll|18|derestriction|The toll road rule no longer applies|Toll road sign with a red cross over it
+endheadlamp|18|derestriction|You no longer have to keep headlamps on because of the earlier sign|Headlamp sign with a red cross over it
+endfreeway|18|derestriction|The freeway ends|Freeway sign with a red cross over it
+crossroad|9|warning|Crossroad ahead|Red triangle with a black cross
+children|6|warning|Children may be near the road ahead|Red triangle with two children running
+railway|39|warning|Railway crossing ahead|Red triangle with a black train
+stopahead|46|warning|Stop sign ahead|Red triangle with a small stop sign inside
+yieldahead|47|warning|Yield sign ahead|Red triangle with a small yield sign inside
+general|47|warning|General hazard ahead|Red triangle with a black exclamation mark
+flashspeed|55|warning|Flashing yellow lights draw attention to the 60 km/h limit|60 km/h speed limit sign with flashing yellow lights
+townsign|47|guidance|The name of a place: Rusape|White rectangle with RUSAPE in black
+bordersign|47|guidance|The way to the Botswana border|White rectangle with BOTSWANA BORDER in black
+direction3|48|guidance|Directions: Chirundu ahead, Mutare right, Bulawayo left|Green board: R3 Chirundu straight ahead, R5 Mutare right, R5 Bulawayo left
+red|54|light|Stop behind the stop line|Traffic light with only red lit
+amber|54|light|Stop, unless you are too close to stop safely|Traffic light with only amber lit, after green
+green|54|light|Go with care if the way is clear|Traffic light with only green lit
+redleft|55|light|You may turn left with care, giving precedence to other traffic|Traffic light with red lit and a green arrow pointing left lit
+redahead|55|light|You may go straight ahead with care|Traffic light with red lit and a green arrow pointing straight ahead lit
+flashamber|55|light|Go with caution and give precedence to traffic from the right|Traffic light with only amber flashing on and off
+broken|56|marking|You may cross this line, but only when it is safe|Road with a broken white centre line
+solid|56|marking|You may not cross this line|Road with one continuous white centre line
+minebroken|57|marking|You may cross if it is safe: the broken line is on your side|Continuous and broken line side by side, the broken line nearer your car
+minesolid|57|marking|You may not cross: the continuous line is on your side|Continuous and broken line side by side, the continuous line nearer your car
+doublesolid|57|marking|Nobody may cross or drive to the right of these lines|Two continuous white centre lines side by side
+stopline|57|marking|Do not cross until you have obeyed the sign or signal|Continuous white line across your lane at a junction
+zebra|57|marking|Zebra crossing: pedestrians go first|Wide black and white stripes across the road
+box|14|marking|Do not enter until your exit is clear|Yellow criss-cross box painted in a junction
+yellowarrows|58|marking|Regulatory arrows: you must obey them|Yellow direction arrows painted in the lanes
+whitearrows|58|marking|Informative arrows|White direction arrows painted on the road
+yellowkerb|58|marking|Parking or stopping is prohibited or restricted here|Yellow line painted along the kerb
+handslow|20|hand|"I am going to slow down"|Driver's right arm out, palm down, moving slowly up and down
+handright|20|hand|"I am going to turn right"|Driver's right arm straight out, held still, palm to the front
+handleft|20|hand|"I am going to turn left"|Driver's right arm out, turning in an anti-clockwise circle
+handstop|20|hand|"I am going to stop"|Driver's right forearm and hand straight up, palm to the front
+handpass|21|hand|"You may overtake me on the right"|Driver's right arm out below shoulder level, moving backwards and forwards
+bikeleft|20|hand|"I am going to turn left" (two-wheeled vehicle)|Motor cyclist with the LEFT arm straight out, palm forward
+tellleft|60|hand|To a police officer: "I wish to turn left"|Driver seen from the front through the windscreen, hand pointing to the driver's left
+tellahead|60|hand|To a police officer: "I wish to go straight on"|Driver's hand raised at the shoulder, forearm moving forward and back
+polfront|59|police|Traffic from the front must stop|Police officer facing you, right arm raised, palm towards you
+polback|59|police|Traffic from behind the officer must stop|Police officer with back to you, one arm stretched out sideways
+polboth|59|police|Traffic from the front and from behind must stop|Police officer facing you, one arm raised and the other stretched out sideways
+polgo|59|police|Traffic in front of the officer may proceed|Police officer facing you, beckoning with the raised hand
+s_time|41|plate|Only between the times shown|Plate with red border: 06:00-09:00
+s_day|41|plate|Only in the daytime|Plate with red border: black sun
+s_night|41|plate|Only at night|Plate with red border: white moon and stars on black
+s_direction|41|plate|In the direction of the arrow|Plate with red border: black arrow pointing left
+s_pay|41|plate|Pay and display|Blue plate: hand, ticket and machine
+s_mass|41|plate|Vehicles of the gross mass shown|Plate with red border: 16t
+s_engine|41|plate|Engine size up to the figure shown|Plate with red border: up to 125 cc
+s_max|42|plate|Number of vehicles allowed|Blue plate: 15 MAX
+s_distance|42|plate|For the distance shown|Plate with red border: For 5km
+s_bus|42|plate|Buses|Plate with red border: black bus
+s_cycle|42|plate|Pedal cycles|Plate with red border: black bicycle
+s_motorcycle|42|plate|Motor cycles|Plate with red border: black motor cycle and rider
+s_car|42|plate|Motor cars|Plate with red border: black car
+s_taxi|42|plate|Taxis|Plate with red border: black car from the front with a roof light
+s_minibus|42|plate|Minibuses|Plate with red border: black minibus
+s_delivery|43|plate|Delivery vehicles|Plate with red border: truck with boxes above it
+s_goods|43|plate|Goods vehicles|Plate with red border: black truck
+s_goods10|43|plate|Goods vehicles with a mass limit|Plate with red border: truck marked 10t
+s_construction|43|plate|Construction vehicles|Plate with red border: black tipper truck
+s_danger|43|plate|Dangerous goods vehicles|Plate with red border: rear of a tanker with an orange diamond
+s_abnormal|43|plate|Abnormal vehicles, which operate under a permit|Plate with red border: letters A and V
+s_rickshaw|43|plate|Rickshaws|Plate with red border: person pulling a two-wheeled cart
+s_tour|44|plate|Tour buses|Plate with red border: TOUR above a bus
+s_hov|44|plate|High occupancy vehicles|Plate with red border: black diamond with 12
+s_emergency|44|plate|Emergency vehicles|Plate with red border: vehicle with a red circle marked A
+s_police|44|plate|Police vehicles|Plate with red border: yellow circle marked POL
+s_disabled|44|plate|Vehicles conveying disabled persons|Plate with red border: person in a wheelchair
+s_authorised|44|plate|Authorised vehicles|Plate with red border: black oval marked CD
+s_agric|44|plate|Agricultural vehicles|Plate with red border: black tractor
+s_animal|44|plate|Animal-drawn vehicles|Plate with red border: animal pulling a cart
+s_towed|44|plate|Towed vehicles|Plate with red border: small trailer
+s_tram|45|plate|Trams|Plate with red border: tram on rails

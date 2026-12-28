@@ -1,0 +1,5 @@
+# Questions left out after checking, as file#line
+people#15
+people#27
+heavy#63
+junctions#20
