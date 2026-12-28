@@ -19,6 +19,7 @@ The bank is exactly 2,000 questions, so that 80 papers of 25 use each one once. 
 
 ## Other text files
 
+- `content/why.txt`: the reason behind each fact, in our own words
 - `content/lessons.txt`: units and lessons, and what each teaches
 - `content/pictures.txt`: what each sign means and shows
 - `content/questions/extra.txt`: past-paper questions that are not in the Code

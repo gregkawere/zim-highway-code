@@ -16,6 +16,8 @@ The build checks that every question has a fact, three different options and an 
 
 - Each question sits in a box from 0 to 5. A right answer moves it up, and it returns after 1, 3, 7, 16, then 35 days. A wrong answer sends it back to box 0. Only the first try in a session counts.
 - Skill in a topic is the share right in your last 30 answers, pulled towards guessing while there are few.
+- The quick check asks one question from each of the 15 topics. Lessons in the topics you missed then come first.
+- Three missions a day are chosen from the date, so they stay the same all day. Each pays 15 points once.
 - **Are you ready?** combines those skills in the proportions of a mock paper, and gives the binomial chance of 22 or more out of 25. It appears after 60 answers. It is an estimate.
 
 ## Progress

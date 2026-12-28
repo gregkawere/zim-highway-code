@@ -138,3 +138,10 @@ details{width:100%;text-align:left;margin-top:12px}summary{font-weight:700;paddi
   .page{padding-bottom:60px;max-width:712px}body:not(.full) #app{padding-left:200px}.page:not(.learn){padding-top:32px}.hero{border-radius:0 0 16px 16px}.stats{margin-inline:0;padding-inline:4px}.labs{grid-template-columns:1fr 1fr}.lab.wide{grid-column:1/-1}.cards{grid-template-columns:repeat(3,1fr)}.toast{bottom:28px}
 }
 @media(prefers-reduced-motion:reduce){.track i{transition:none}.btn:active{transform:none}}
+
+/* Gomo's reasons, missions and the race */
+.says{display:flex;align-items:flex-end;gap:12px;margin-top:22px}.says .gomo{flex:none;width:72px;height:90px}.bubble{position:relative;flex:1;padding:12px 14px;border-radius:14px 14px 14px 0;background:#fff3cf;line-height:1.4}.bubble small{font-weight:700;color:var(--copper)}
+.because{margin-top:8px;padding-top:8px;border-top:1px solid currentColor}
+.quick{margin-top:18px}.missions{margin:20px 0 8px}.missions ul{list-style:none;margin:8px 0 0;padding:0;border:2px solid var(--line);border-radius:12px}.missions li+li{border-top:2px solid var(--line)}.missions a{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 14px;color:var(--ink);text-decoration:none}.missions i{flex:none;display:grid;place-items:center;width:26px;height:26px;border:2px solid #8b989d;border-radius:50%;color:#fff}.missions .done i{background:var(--green);border-color:var(--green)}.missions b{flex:1}.missions small{color:var(--soft)}
+.tile.race{grid-column:1/-1;position:relative;padding-right:104px;background:#ffe9b8;border-color:#e0a030}.tile.race .gomo{position:absolute;right:14px;bottom:0;width:80px;height:92px}
+.race>header h1{flex:1}.race>header .clock{padding-right:10px}.race .hill{position:relative;overflow:hidden}.race .hill svg{display:block;width:100%}.race .hill>svg{height:auto;max-height:26vh}.climb{position:absolute;transition:left .4s,bottom .4s}.climb.goat .gomo{width:38px;height:48px}.climb.you{padding:2px 8px;border-radius:10px;background:var(--blue);color:#fff;font-weight:700;font-size:.875rem}

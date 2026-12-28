@@ -32,6 +32,11 @@ async function play(browser, name, options, base) {
   }
   for (const k of ['smart', 'mistakes', 'cars', 'extra', 'signs']) { await open('#practice/' + k); const r = await page.evaluate(finishRun, 5); check(!r.stuck, `${name}: practice ${k}: ${r.stuck}`); }
 
+  await open('#practice/check'); const plan = await page.evaluate(finishRun, 4); check(/plan is ready/.test(plan.text || '') && await page.evaluate(() => ZHC.store.s.start.length === 3), `${name}: quick check: ${JSON.stringify(plan)}`);
+  // Race: 12 right wins; doing nothing loses. Missions pay once.
+  await open('#race'); await page.click('.go'); for (let i = 0; i < 12; i++) await page.click('.option[data-i="0"]:not(:disabled)'); await page.waitForSelector('.finish'); check(/beat the goat/.test(await page.innerText('.finish')), `${name}: race not won`);
+  await open('#race?2'); await page.click('.go'); await page.waitForSelector('.finish', { timeout: 90000 }); check(/got there first|Time is up/.test(await page.innerText('.finish')), `${name}: race not lost`);
+  check(await page.evaluate(() => { const S = ZHC.store, x = S.s.xp; S.count('race'); S.count('lesson'); return S.missions().length === 3 && new Set(S.missions().map((m) => m.k)).size === 3 && S.s.xp === x; }), `${name}: missions`);
   // Exam: 22 right passes, 21 does not; it survives a reload
   for (const [paper, wrong, pass] of [[7, 3, true], [8, 4, false], ['mix', 0, true]]) {
     await open('#exam/' + paper);

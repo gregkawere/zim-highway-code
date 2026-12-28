@@ -1,0 +1,350 @@
+# The reason behind each fact:  id | why, in Gomo's words
+# These are our own explanations, not text from the Highway Code. The app labels them so. Do not add rules or legal claims here.
+system-01|No law can list every situation. Courtesy fills the gaps, and it prevents crashes just as well.
+system-02|If everyone keeps to one side, two cars that meet pass each other without having to guess.
+system-03|You share the road with trucks, cyclists and walkers. You can only predict them if you know their rules too.
+system-04|A crash usually starts when one of these four goes wrong. Knowing the four tells you where to look for danger.
+system-05|Everyone here moves at a different speed and has different protection, so each one needs different care from you.
+system-06|A bend, a wet patch or a cow beside the road can change what is safe, even when the rules stay the same.
+system-07|At 60 km/h you travel almost 17 metres every second. Look away for two seconds and you have driven 33 metres blind.
+system-08|Anger narrows your attention and makes you hurry. You see less just when you need to see more.
+system-09|If you pay back a reckless driver, there are now two reckless drivers on the road.
+system-10|A learner needs time to think about things that you do without thinking. Extra space gives them that time.
+system-11|They may not see or hear you, and they cannot jump out of the way. Only you can make the difference.
+system-12|Alcohol and drugs slow your brain and also make you feel sure of yourself. You cannot judge your own judgement.
+system-13|If you cannot see the road, you cannot know it is empty. Hope is not a view.
+system-14|Children act before they think. The sign gives you time to slow down before one appears.
+system-15|Children copy what you do, not what you say.
+system-16|A child who is late runs, and a child who runs does not look.
+system-17|A ball or a game takes all of a child's attention, and the road needs all of it too.
+system-18|The child sees you, not the car between you. Wait on the child's side and there is no road to cross.
+system-19|A car has a tonne of metal around the driver. A person walking has only skin. The one who can do more harm must take more care.
+position-01|A small child or a sleeping dog close to the car is hidden from the driver's seat.
+position-02|Moving traffic does not expect a parked car to come alive. The one who changes the picture must wait.
+position-03|Staying left leaves the most space between you and oncoming traffic, and lets faster traffic pass.
+position-04|The centre is where oncoming drivers will be if they make a small mistake. Leave that space free.
+position-05|The arrow shows the side where there is room. The other side may bring you face to face with traffic.
+position-06|The other side belongs to people coming towards you. You need a clear reason to borrow it.
+position-07|The blocked side is your problem, not theirs. They are on their own side and expect it to be free.
+position-08|Going out is easy. You must also have room to come back before someone arrives.
+position-09|On a blind corner or rise, you and an oncoming driver see each other very late. Keeping left means you still miss each other.
+position-10|These are places where someone can appear suddenly or where there is no room to escape.
+position-11|Two cars meeting at 60 km/h close the gap at 120 km/h. Slowing down and keeping left gives you both time and space.
+position-12|With one strip each, both vehicles keep some wheels on tar and nobody is pushed off the road.
+position-13|A motor cycle has only one track of wheels. It needs one strip, and loose gravel can make it fall.
+position-14|The tar is too narrow for two. If each gives up half, both pass safely.
+position-15|You see the front of the truck first. A trailer behind it can swing wider than the truck itself.
+position-16|If you know that the car ahead will brake, you can start slowing before it does.
+position-17|The faster you go, the further you travel before you even touch the brake. So the gap must grow with speed.
+position-18|Wet or loose ground gives tyres less grip, and in bad light you see trouble later. Both need more room.
+position-19|Two seconds covers your reaction time with some to spare. It also grows by itself, because you cover more metres in two seconds when you go faster.
+position-20|Each change of lane crosses someone else's path. Choose once, early, and you cross fewer.
+position-21|Cutting in takes the safe gap that another driver had kept in front of them.
+position-22|A driver beside you has nowhere to go. Every step in this list helps you find them, or tells them your plan.
+position-23|Look first, then tell, then move. If you move first, the looking comes too late.
+position-24|If slow traffic stays left, faster traffic has one clear side to pass on.
+position-25|Moving over gives the other driver a better view and more room. The sooner they are past, the safer you both are.
+position-26|If you speed up, the other driver is stuck on the wrong side for longer, facing oncoming traffic.
+position-27|A driver who surprises you makes you jump. A driver you have already seen does not.
+position-28|You can sometimes see further ahead than the driver behind you. But the decision is still theirs.
+junctions-01|A late turn surprises everyone around you. Turning back later costs minutes. A crash costs much more.
+junctions-02|Your position tells others where you are going, even before your signal does.
+junctions-03|From the far left, your turn crosses nobody's path, and no cyclist can slip in beside you.
+junctions-04|Moving to the right of your side lets others pass on your left while you wait.
+junctions-05|You can only give way if you are slow enough to stop.
+junctions-06|The rule says whose turn it is. Your eyes say whether the other driver is obeying it. You need both.
+junctions-07|The car you pass may hide someone crossing, or may turn across you. Each exception is a case where that danger is controlled.
+junctions-08|They go straight on and need not slow for you. You are the one crossing their path, so you wait.
+junctions-09|If you stop inside the box, you block the road for people who have a clear exit.
+junctions-10|If cars entering had priority, the circle would fill up and nobody could leave it. Letting it empty keeps it moving.
+junctions-11|What matters is that nobody has to brake for you, not that the circle is empty.
+junctions-12|If you signal too early, people think you are leaving at the exit before yours, and they pull out.
+junctions-13|With no signs, everyone needs the same simple answer. “The one on the right goes first” gives one for any two cars that cross.
+junctions-14|Drivers on the major road travel faster and do not expect to stop. You are already slow, so waiting is easier for you.
+junctions-15|The other driver may not have seen you. Being in the right does not stop a car.
+junctions-16|Your green or your clear road is not a shield. The other driver can still fail to stop.
+junctions-17|Someone's life may depend on those seconds. When you stand still, the driver knows exactly where you are.
+junctions-18|First to stop, first to go. It is a queue, and everyone knows how a queue works.
+junctions-19|Know the junction, slow down, show what you will do, then go. Each step gives you or others more time.
+junctions-20|If you expect a mistake, you are ready for it. If you expect to be let through, you are not.
+junctions-21|Lights are placed where signs alone cannot manage the traffic. An officer can see what the lights cannot.
+junctions-22|Only when you are standing still do you have time to look properly both ways. The line keeps your nose out of the traffic.
+junctions-23|Here you can usually see far enough to decide while still rolling. If anyone is coming, you wait.
+junctions-24|You are crossing the path of someone with no protection, and they may have their back to you.
+junctions-25|Moving over for a turn is a change of lane. The same blind spot is there.
+overtaking-01|The road ahead has a danger that you may not see from where you are, so the sign decides for you.
+overtaking-02|A long, slow vehicle takes a long time to pass another one, and that blocks the road for everyone.
+overtaking-03|Each overtake puts you on the wrong side of the road. That risk should buy you something real.
+overtaking-04|We keep left, so the free space is on the right. Drivers also expect to be passed there.
+overtaking-05|A driver turning right leaves the left side empty. In other cases, that driver may move left into you.
+overtaking-06|The shoulder is for people walking, cycling and breaking down. It may also be soft or end suddenly.
+overtaking-07|If you do not fit in the lane, you will push someone, or be pushed yourself.
+overtaking-08|Each jump makes a new surprise for the drivers around you, and saves you almost no time.
+overtaking-09|Overtaking can go wrong in front, behind or beside you. These checks cover all three.
+overtaking-10|If your plan works only when someone else helps, it is not a plan.
+overtaking-11|The person waving you on may be wrong about the road, and you are the one who will meet the truck.
+overtaking-12|From the right position you see further ahead, and the drivers behind can see what you are planning.
+overtaking-13|You want to spend as little time as possible on the wrong side. Easing back gently leaves the other driver their gap.
+overtaking-14|You and the oncoming car close the gap at both your speeds added together. It disappears faster than it looks.
+overtaking-15|The people who painted the line measured how far drivers can see there. Trust the line.
+overtaking-16|To pass, you need to see enough empty road to go out and come back. Here you cannot.
+overtaking-17|A driver rarely stops for no reason. The reason may be a child you cannot see.
+overtaking-18|There is no shoulder to escape to, and the road may be narrower than you think.
+overtaking-19|If the vehicle ahead stops, you could be left on the wrong side beside the track, or on it.
+overtaking-20|The vehicle you want to pass can hide the person who is crossing.
+overtaking-21|Cars can come out of the side road, and the car you are passing may turn into it.
+speed-01|The sign was put up for a good day. It does not know that it is raining, or that you are tired.
+speed-02|One unit for the whole country means that the number alone tells you everything.
+speed-03|The limit is set for the road ahead, so be at that speed when you reach the sign, not some time after it.
+speed-04|A rule needs a clear end as well as a clear start, or drivers would have to guess.
+speed-05|A safe speed is one at which you can stop in the space you can see. That space changes all the time.
+speed-06|You see less, and on a wet road tyres grip less. Both mean that you need more room to stop.
+speed-07|Driving into glare is driving with your eyes closed. Slowing down buys time for them to recover.
+speed-08|Something can appear here with little warning. Knowing the road does not tell you who is on it today.
+speed-09|You both have to move off part of the tar, and loose edges are hard to control at speed.
+speed-10|Children and animals change direction without warning. A slower car gives you time to answer.
+speed-11|Double the speed carries four times the energy. In a crash, all of it has to go somewhere.
+speed-12|Your eye sees, your brain decides, your foot moves. The car keeps its full speed all that time.
+speed-13|Even at 40, you need about four car lengths to stop. A child who steps out closer than that will be hit unless you can steer away.
+speed-14|From 40 to 60 is only half as much speed again, yet it doubles the distance you need.
+speed-15|This is longer than a football field. At night, your lights may not even reach that far.
+speed-16|Your brain takes the same time at any speed. But the brakes must remove the energy, and that grows with the square of the speed.
+speed-17|Petrol vapour is in the air around the pump, and you cannot see it. A small spark can light it.
+speed-18|The two vehicles are not joined, so neither driver can steer or stop them both.
+signals-01|A signal is a message, not a permission. The other driver may not have seen it.
+signals-02|People need time to see it, understand it and slow down. A late signal gives them none.
+signals-03|The movement looks like pressing something down, which is what is happening to your speed.
+signals-04|Your arm points to where the car is going.
+signals-05|From the driver's seat on the right, the left arm cannot be seen outside. So the right arm draws a circle that turns to the left.
+signals-06|On a bicycle both arms can be seen, so you can simply point with the left one.
+signals-07|A raised open hand means stop almost everywhere, even to people on foot.
+signals-08|The low swinging arm looks like waving someone past you.
+signals-09|A light left flashing tells a lie. Someone may pull out because they believe that you are turning.
+signals-10|The faster you go, the more road the driver behind needs to react. So the signal comes earlier.
+signals-11|An officer is there because something is not normal. A sign cannot know that, but the officer does.
+signals-12|The arm gets tired, but the traffic from the other side is still moving. Wait for a clear “go”.
+signals-13|The wave may be for the car beside you. If you both go, you meet in the middle.
+signals-14|The palm faces the people it stops. If you see the palm, it is for you.
+signals-15|The officer cannot look at you, so the stretched arm works like a gate across the road behind.
+signals-16|It is the two signals together. One arm stops the front and the other stops the back.
+signals-17|The officer plans the whole junction. If they know where you want to go, they can fit you in.
+signals-18|The officer faces you, so a clear pointing hand is the quickest message.
+signals-19|The hand moves along the way that you want to go: forward.
+signals-20|It is the signal that everybody already knows, so it needs no new one.
+signals-21|While the officer listens to you, nobody is controlling the junction.
+signals-22|If hooters are used for anger, people stop hearing them as a warning.
+driver-01|A licence shows that someone tested you before you were trusted with other people's lives.
+driver-02|You must understand the language of the road before you join the conversation.
+driver-03|A learner is busy with the pedals and the wheel. A second pair of trained eyes watches the road.
+driver-04|A passenger's weight changes how a motor cycle balances, and you are still learning to balance it alone.
+driver-05|A test takes minutes. Rain, night, goats and tired drivers come later.
+driver-06|If you hurt someone, they need help with the cost, even if you have no money.
+driver-07|Judging speed and risk takes some growing up as well as practice.
+driver-08|One mistake by a bus or kombi driver can hurt many people who trusted them.
+driver-09|The plate asks others for patience and space, without a word being said.
+driver-10|Good driving cannot help you if the brakes do not work.
+driver-11|Your body is part of the machine. If it is slow, the whole car is slow.
+driver-12|When the car stops suddenly, your body keeps going at the same speed. The belt stops you before the windscreen does.
+driver-13|You see least when you go backwards, and nobody expects you to come that way.
+driver-14|No one mirror shows everything. A small child behind the car may appear in none of them.
+driver-15|Mirrors show only a part of the view. Going slowly means that you can stop at once.
+driver-16|The front wheels do the steering. When you go backwards, they swing the nose out like the tail of a fish.
+driver-17|Someone standing outside can see the corners that you cannot.
+driver-18|A phone takes your hand, your eyes and your mind, all at the same time.
+driver-19|A heavier vehicle behind can push the lighter one, and then the back is doing the driving.
+driver-20|A short link makes both vehicles move as one, and stops others from trying to drive through the gap.
+driver-21|You need free arms and a clear view. Extra weight also makes the car slower to stop.
+driver-22|A seat holds you. Outside it, one bump or one turn is enough to throw you off.
+driver-23|A goods vehicle is built to hold goods. In a sudden stop, people in the back have little to hold them.
+driver-24|The stripes promise the walker a safe place. The promise only works if every driver keeps it.
+night-01|Lights help you to see. Just as important, they help others to see you, even before it is fully dark.
+night-02|You see less, others see you less, and your body wants to sleep.
+night-03|Dark glasses take away light when you already have too little.
+night-04|The left edge of the road guides you, while the bright light stays out of the centre of your eyes. Two blind drivers are worse than one.
+night-05|One flick is a reminder. More than that dazzles the driver who is coming towards you.
+night-06|If you need more road to stop than you can see, you will hit whatever is in the dark part.
+night-07|One lamp may be broken, and you do not know which one. The rest of the car may be nearer to you than the light.
+night-08|After a bright light, eyes need several seconds to see again. That driver is coming towards you while they wait.
+night-09|Your bright lights reach other people's eyes from the front, and through their mirrors from behind.
+night-10|A dark car on a dark road is a wall that nobody can see.
+night-11|A sleeping driver does not brake. Only rest cures tiredness. Fresh air and music do not.
+night-12|Rain and mist hide you as well as the road. Lights make you visible from further away.
+night-13|Fog lights shine low, under the mist. In clear air they only dazzle people.
+night-14|You see the danger later and the tyres grip less. Extra space makes up for both.
+night-15|Glare hides exactly what is in front of you. Shade your eyes and the road comes back.
+night-16|In the dark you see the lights, not the length. The trailer comes after them.
+people-01|A kerb and a few steps between you and the traffic is the best protection a walker has.
+people-02|You can see what is coming towards you and step aside. You cannot do that with your back to it.
+people-03|One behind the other, you take up less of the road and are easier to miss.
+people-04|On a straight stretch you and the driver see each other early. A car cannot stop as quickly as you can.
+people-05|Dark clothes vanish at night. A reflector sends the car's own light back to the driver.
+people-06|A child can pull away in a second. Your body between them and the traffic gives you that second back.
+people-07|The parked vehicle hides you from drivers who are passing it, and a reversing driver has a poor view behind.
+people-08|The bus is tall. Drivers cannot see you, and you cannot see them, until you are already in the road.
+people-09|When the bus has gone, you can see the whole road, and it can see you.
+people-10|A screen takes your eyes and ears away from the traffic. A moving vehicle can pull you under it.
+people-11|A slow cart on the left lets others pass. One in the middle makes a queue, and queues make people take risks.
+people-12|A cart has no lamps like a car. White in front and red behind also tells drivers which way it is facing.
+people-13|A dark animal at night is almost invisible, and it is heavy enough to kill the people in a car.
+people-14|Animals do not know the rules, and in the dark drivers do not see them until it is too late.
+people-15|A flag can be seen above the dust and the backs of the herd. An adult is strong enough to control the animals.
+people-16|A dog follows its nose, not the traffic. The driver who swerves to miss it may hit someone else.
+people-17|A loose animal moves its weight around, and that can tip the vehicle or distract the driver.
+people-18|A cart fills the whole track and pushes the cyclists out into the traffic.
+people-19|Wide tarred roads carry fast traffic, and a car at speed cannot stop in time for a cow.
+people-20|An animal can take fright at any noise. Someone must be there to hold it.
+people-21|In a crash, a passenger without a belt is thrown forward, and can also crush the person in front.
+people-22|An adult belt does not fit a small body. The restraint puts the force where a child can take it.
+people-23|A bottle from a window can hit a rider or make a driver swerve.
+people-24|The driver has seconds to deal with danger. Do not use them up.
+people-25|At highway speed, a sudden stop throws a standing person the length of the bus.
+people-26|Drivers behind do not expect a bus to stop there, so they may drive into it or into you.
+people-27|The left side is the kerb side. The other side opens into the traffic.
+cycles-01|The left is the slow side, so faster traffic can pass without weaving around you.
+cycles-02|A driver can only give you space if they can guess where you will be.
+cycles-03|Each extra rider in the row pushes someone further into the traffic.
+cycles-04|You come out between walls and walkers. On foot, you can stop in one step.
+cycles-05|If one of you brakes or swerves, the other has no time to answer.
+cycles-06|A trouser leg caught in the chain stops the pedals and can throw you off. The saddle keeps you balanced.
+cycles-07|A track keeps slow, unprotected riders away from heavy, fast traffic.
+cycles-08|In a fall, your head hits the ground at the speed you were going. A loose helmet comes off before it can help.
+cycles-09|White in front and red behind tells a driver that you are there, and which way you are going.
+cycles-10|A pothole can turn the wheel in an instant. Two hands can hold it.
+cycles-11|Extra weight makes a bicycle hard to balance and slow to stop.
+cycles-12|A passenger moves about. It takes strength and experience to keep two people upright.
+cycles-13|A driver judges the space by the size of the bicycle. A load that sticks out gets hit.
+cycles-14|Everyone knows that a bell means a bicycle. You may need to warn and to slow down in the same moment.
+cycles-15|Car headlamps point low, so a low reflector catches their light. It still works when the lamp fails.
+cycles-16|A small reflector looks like nothing from far away. The size makes sure that it is seen in time.
+cycles-17|If one brake fails, the other can still stop you. The front wheel does most of the stopping.
+cycles-18|The passenger falls just as hard as the rider. Neither has a car body around them.
+cycles-19|Weight in the middle, facing forward, leans with the bike. Weight anywhere else fights it.
+cycles-20|The lights tell others what you are and what you are doing. A side car makes you wider, so it needs its own lamp.
+cycles-21|Noise tires people, frightens animals and can hide a warning sound.
+cycles-22|A car with one bad wheel has three more. A motor cycle has only one more.
+cycles-23|A motor cycle is narrow and easy to miss. The lights speak for it.
+cycles-24|A heavy machine can crush a leg when it falls. The bars hold it up off the rider.
+cycles-25|The same colours on every vehicle mean that nobody has to work out if you are coming or going.
+cycles-26|A bicycle is light, and you are the sail. A gust can move you before you can steer.
+heavy-01|More mass carries more energy at the same speed, and the brakes must remove all of it.
+heavy-02|Each trailer adds a joint that can bend. A small swing at the front becomes a big one at the back.
+heavy-03|When the truck brakes, a loose load keeps moving. Too much mass wears out brakes and tyres.
+heavy-04|If the drawbar breaks, the chain is all that keeps the trailer from running free.
+heavy-05|Weight at the back lifts the front, so your lights shine into people's eyes and the wheels steer less well.
+heavy-06|If the mass is written on the side, the driver, the loader and the police can all check for overloading.
+heavy-07|City streets are narrow and full of people. A long truck cannot turn or stop easily there.
+heavy-08|A parked truck hides people and side roads, and at night it is a wall in the dark.
+heavy-09|If it spills, helpers must know what it is before they come near.
+heavy-10|It takes up space, it can hit people and it needs lights. It has no engine, but it needs the same care.
+heavy-11|At night a truck can look like a gap in the road. The strips draw its shape for you.
+heavy-12|The warning must come early enough for a driver to see it, react and slow down. Too near is too late, and too far seems to belong to something else.
+heavy-13|Others can see how tall it is, and judge if it will pass under a bridge or a cable.
+heavy-14|It may fill the whole road. Daylight and an escort let others see it in time.
+heavy-15|The load does not have the shape people expect. Words, flags and lights together make sure that somebody notices.
+heavy-16|The load is wider than a lane, and in the middle of the road it has a little room on both sides.
+heavy-17|You cannot see past it. The escort can.
+heavy-18|Going downhill, gravity pushes the load. If you are in front, you are in the place it needs to stop.
+heavy-19|It cannot move over for you, because it needs that space. You can move over for it.
+heavy-20|The escort arrives before the load so that you have time to make room.
+heavy-21|You cannot see how much of the road the load will take around the bend. Be ready before you meet it.
+heavy-22|The motorcade moves fast and close together. A clear road with still vehicles is the safest for everyone.
+heavy-23|Stopping in line keeps one clear path, and nobody has to cross in front of anyone.
+heavy-24|What matters is that you are still, easy to see and out of the way.
+heavy-25|Drivers may come from any side and in a group. If you move after the first car, you may meet the next one.
+heavy-26|On a bridge there is no room to pass you. A strange car joining in looks like a threat.
+heavy-27|A circuit has barriers, and no walkers or oncoming cars. A public road has people who did not agree to race.
+incidents-01|The driver behind needs time to see that you are slowing. If you stop suddenly, you take that time away.
+incidents-02|The road is already narrow there. Your car would close what is left.
+incidents-03|These are the places where drivers see you last, and have the least room to go around you.
+incidents-04|Your car hides the walker from the driver, and the driver from the walker.
+incidents-05|A running engine needs only a bump or a child's hand to start moving the car.
+incidents-06|A slope that you cannot feel can still roll a car away.
+incidents-07|An opened door is a wall in front of a cyclist. On the left side, you step out onto the kerb.
+incidents-08|The front wheels steer, so going backwards lets you swing the front into a small space.
+incidents-09|The next driver expects a moving road. Lights and triangles tell them early that something has stopped.
+incidents-10|If you stare at one crash, you can cause the next one, and you slow down the ambulance.
+incidents-11|The first few minutes can decide if someone lives. You may be the only person there.
+incidents-12|An injured person cannot help themselves. A person who has died still deserves protection and respect.
+incidents-13|People who are hurt or have lost something need to know whom to speak to.
+incidents-14|If nobody could take your details, the police can keep them safe for the people who need them.
+incidents-15|After a shock, the body loses heat and the mind panics. Warmth and a calm voice help both.
+incidents-16|Moving a person can make a neck or back injury worse. Food or drink can choke them, or get in the way of an operation.
+incidents-17|The order follows what kills fastest. The letters help you when your own mind is racing.
+incidents-18|If you get hurt too, there are two casualties and no helper.
+incidents-19|The brain cannot last long without oxygen. The compressions do the heart's work until help comes.
+incidents-20|The road has changed since you last drove on it. Workers may be only a step away from your car.
+incidents-21|If each lane lets in one car, both lanes move and nobody has to push. Cones may hide a hole or a worker.
+incidents-22|Two wheels need clean ground. Grit that a car does not notice can put a rider on the road.
+incidents-23|The machines are interesting, but the queue in front of you is what you will hit.
+incidents-24|A train is wider than its track and pushes air as it passes. Three metres keeps you clear of both.
+incidents-25|A train may need a kilometre or more to stop, and it cannot steer. You can do both.
+incidents-26|The train you can see hides the train you cannot see, and also covers its sound.
+signs-01|Signs stand, markings lie on the road and signals change. Each works where the others cannot.
+signs-02|First ask what the sign wants from you: to obey, to be careful, or just to know.
+signs-03|The same three questions work on the ground too: must I, should I watch out, or does it just help me?
+signs-04|Blue says “do this”. Giving one kind of user a lane keeps fast and slow traffic apart.
+signs-05|Red is the colour of danger and of no. Before you even see the picture, the ring says that something is forbidden.
+signs-06|A rectangle marks out a place, like a label on a door. It tells you whose place it is.
+signs-07|On its own, “06:00 to 09:00” means nothing. It needs a main sign to say what happens then.
+signs-08|A triangle has a sharp shape that stands out, so you notice it before you reach the danger.
+signs-09|If you know early where to go, you do not make a sudden turn.
+signs-10|No other sign has eight sides. You can recognise it from behind, or when it is covered in mud.
+signs-11|Everyone who stops at the same place can see properly, and others know where you will be.
+signs-12|The children walk when the sign is out. The last child may be small and slow.
+signs-13|A train cannot stop for you, so the sign makes sure that you have stopped and looked.
+signs-14|The officer needs to finish checking. The road being clear is not what you are waiting for.
+signs-15|Going left, you join only one stream. Going straight or right, you cross more of them, so you need the full stop.
+signs-16|Its shape is unique too, so a driver can tell it even from the back.
+signs-17|You may roll past if nothing is coming, but a train always has the first turn.
+signs-18|Signs and laws use these words. You must know if your vehicle is the one that they mean.
+signs-19|The number of people decides which signs and rules speak to you.
+signs-20|Most kombis are in this group, so a “minibus” plate speaks to their drivers.
+signs-21|It sits between the minibus and the big bus, so it needs its own name.
+signs-22|What the vehicle was made for decides its class, not what is inside it today.
+signs-23|It breaks the normal limits, so someone must first check that the trip can be made safely.
+signs-24|Black on white with a red edge is easy to see in poor light, and it looks like nothing else on the road.
+lights-01|Amber clears the junction before the other side starts. It is there to end the traffic, not to hurry it.
+lights-02|Traffic does not all want to go the same way. An arrow can let one direction move while the others still wait.
+lights-03|A light can change at any moment. If you are ready, you stop gently, and the car behind can too.
+lights-04|On your red, someone else has green, and they are not expecting you.
+lights-05|Green says that it is your turn. It does not say that the road is empty.
+lights-06|The robot has stopped sharing out turns, so you go back to the basic rule: look to your right.
+lights-07|Others may be moving on their own green. Your arrow lets you join them, not push them aside.
+lights-08|If you stop in the middle, the cross traffic gets a green light and nowhere to go.
+lights-09|They started to cross when it was allowed. They cannot disappear when your light changes.
+lights-10|Two drivers can both be trying it from different sides. They meet in the middle, at full speed.
+lights-11|A light that moves catches your eye when a board might not.
+lights-12|If you drive on top of the line, you are using two lanes, and nobody can pass you safely.
+lights-13|The gaps show that there is usually enough view to pass. Usually is not always, so you look.
+lights-14|The line is there because drivers cannot see far enough, even if it feels clear today.
+lights-15|One direction can often see further than the other. Each side gets the line that fits its own view.
+lights-16|A double line means that it is unsafe from both directions.
+lights-17|If you stop behind the line, you leave room for people crossing and for trucks turning.
+lights-18|The strong stripes can be seen from far. Away from junctions, the driver has only one thing to watch.
+lights-19|The walker is unprotected, and the driver needs only a foot to stop.
+lights-20|Two colours let one shape say two things: “you must” and “this may help you”.
+lights-21|If everybody in the lane goes the way of the arrow, nobody has to cut across.
+lights-22|White shows where you fit in. Yellow shows where a stopped car would cause trouble.
+lights-23|On a bend, it is easy to drift wide. The line shows the edge of your space when you cannot see who is coming.
+lights-24|Signs stand at the side. Markings are right where your eyes already are: on the road.
+vehicle-01|When something breaks at speed, other people pay for it too.
+vehicle-02|Most parts wear out slowly, so you do not notice. A trained eye does.
+vehicle-03|With too much play, you turn the wheel and nothing happens for a moment. At speed, that moment is many metres.
+vehicle-04|The grooves carry water away. Without them, the tyre floats on the water and cannot grip.
+vehicle-05|All your grip comes from four patches of rubber, each about the size of your hand. Rough driving wears them away.
+vehicle-06|You cannot smell the danger. The gas makes you sleepy before you know that anything is wrong.
+vehicle-07|A warning works only if it is rare.
+vehicle-08|The load blocks the view straight back, so you have to look down both sides of it.
+vehicle-09|You drive with your eyes. A dirty screen in low sun turns into a white wall.
+vehicle-10|If the back never shows white and the front never shows red, others know which end they are looking at.
+vehicle-11|In the dark, the colour alone tells a driver if they are meeting you or following you.
+vehicle-12|A pole pointing backwards is almost invisible from straight behind. Cloth works by day, and a light works by night.
+vehicle-13|In a crash the car stops at once, and the belt is what stops you with it.
+vehicle-14|Aimed too high, they blind others. Aimed too low, they leave you blind.
+vehicle-15|If the coupling breaks, the chains are the second chance.
+vehicle-16|From the car behind you cannot always see the rope or the bar. The T tells you that two vehicles move as one.
+vehicle-17|If only the front vehicle brakes, the trailer pushes it from behind, and it can fold round.
+vehicle-18|The suspension keeps the tyres pressed on the road. When it breaks, you can lose your steering.
+vehicle-19|A small cut in the tar lets in rain, and rain makes a pothole. We all drive on it afterwards.
+vehicle-20|A missing stop sign can kill the next person who comes. Reporting it can save them.
+vehicle-21|You cannot see if a part is weak until the day you need it. The standards body has tested it for you.

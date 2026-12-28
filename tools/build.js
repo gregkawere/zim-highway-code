@@ -12,6 +12,8 @@ const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) {
 // ---- Facts and pictures
 const facts = {}, pics = {};
 for (const l of lines(read('facts.txt'))) { const [id, page, text] = l.split('|'); facts[id] = { page: page.split(',')[0], text }; }
+for (const l of lines(read('why.txt'))) { const [id, why] = l.split('|'); if (!facts[id]) fail('reason for unknown fact ' + id); else facts[id].why = why; }
+for (const id of Object.keys(facts)) if (!facts[id].why) fail('no reason for ' + id);
 for (const l of lines(read('pictures.txt'))) { const [id, page, group, name, look] = l.split('|'); if (!Z.PICS[id]) fail('no drawing for ' + id); pics[id] = { page: page.split(',')[0], group, name, look }; }
 const topicOfPic = (id) => ({ light: 'lights', marking: 'lights', hand: 'signals', police: 'signals' }[pics[id].group] || 'signs');
 
@@ -191,9 +193,9 @@ const notes = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Zimbabwe Highway Code in simple notes: rules and road signs</title>
 <meta name="description" content="The rules of the Zimbabwe Highway Code in simple words, with ${Object.keys(pics).length} road signs, signals and markings and their meanings. Free revision notes for the provisional licence test.">
 <link rel="canonical" href="${URL0}notes.html"><link rel="icon" href="icons/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/notes.css"></head>
-<body><main class="page notes"><a class="back" href="./">Open the app</a><h1>The Zimbabwe Highway Code in simple notes</h1><p class="lead">${Object.keys(facts).length} rules in our own words, each with its page in the Highway Code, and ${Object.keys(pics).length} signs, signals and markings. Use it to revise, and keep the official Highway Code as your authority.</p>
+<body><main class="page notes"><a class="back" href="./">Open the app</a><h1>The Zimbabwe Highway Code in simple notes</h1><p class="lead">${Object.keys(facts).length} rules in our own words, each with its page in the Highway Code and our own explanation of the reason, and ${Object.keys(pics).length} signs, signals and markings. Use it to revise, and keep the official Highway Code as your authority.</p>
 <nav aria-label="Topics"><ul>${units.map((u) => `<li><a href="#${u.t}">${u.title}</a></li>`).join('')}<li><a href="#sign-list">Road signs and meanings</a></li></ul></nav>
-${units.map((u) => `<section id="${u.t}"><h2>${u.title}</h2><p class="why">${u.why}</p><ul>${Object.entries(facts).filter(([k]) => k.startsWith(u.t + '-')).map(([, f]) => `<li>${esc(f.text)} <small>(${pageOf(f.page)})</small></li>`).join('')}</ul></section>`).join('\n')}
+${units.map((u) => `<section id="${u.t}"><h2>${u.title}</h2><p class="why">${u.why}</p><ul>${Object.entries(facts).filter(([k]) => k.startsWith(u.t + '-')).map(([, f]) => `<li>${esc(f.text)} <small>(${pageOf(f.page)})</small><span class="because">Why? ${esc(f.why)}</span></li>`).join('')}</ul></section>`).join('\n')}
 <section id="sign-list" class="book"><h2>Road signs and meanings</h2><ul>${Object.entries(pics).map(([id, p]) => `<li><span class="bs">${Z.pic(id)}</span><b>${esc(p.name)}</b><small>${esc(p.look)}. Page ${p.page}</small></li>`).join('')}</ul></section>
 <p class="fine">Independent study notes. Not made or approved by VID, the Traffic Safety Council of Zimbabwe or the Ministry of Transport.</p></main></body></html>
 `;

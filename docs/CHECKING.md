@@ -6,7 +6,7 @@
 | 480 signs, signals and markings | 210 written by an AI agent, 34 written for sign-and-plate pairs, and 236 made from `content/pictures.txt` | A separate AI agent answered all 480 without the key and agreed on all of them. It flagged five for wording, and three of those were changed. |
 | 480 junctions | Worked out by the rules engine in `js/junction.js`, which leaves out any scene without one clear answer | `tests/check-junctions.js` answers all 480 with separate code that tries every possible order. No differences. |
 
-The 348 facts were read from a scan of the Highway Code page by page. **No driving instructor or VID examiner has checked the questions yet.** If you are one, your corrections are very welcome.
+The 348 facts were read from a scan of the Highway Code page by page. The 348 reasons in `content/why.txt` were written by an AI from general road safety knowledge and basic physics. They are not from the Code, and nobody else has reviewed them yet. **No driving instructor or VID examiner has checked the questions yet.** If you are one, your corrections are very welcome.
 
 ## Where the sources are unclear or disagree
 

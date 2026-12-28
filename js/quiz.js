@@ -58,17 +58,17 @@
       Z.quiet(); progress(); foot.className = ''; foot.innerHTML = ''; next = null; current = null;
       if (i >= total()) return onEnd({ first, asked, missed });
       const s = queue[i]; main.innerHTML = '';
-      if (s.card) { const c = el(`<section class="card">${s.card}</section>`); main.append(c); const say = c.querySelector('.say'); if (say) say.onclick = () => Z.speak(c.querySelector('.fact').textContent); button('Continue'); foot.querySelector('button').focus({ preventScroll: true }); }
+      if (s.card) { const c = el(`<section class="card">${s.card}</section>`); main.append(c); const say = c.querySelector('.say'); if (say) say.onclick = () => Z.speak([...c.querySelectorAll('.fact, .bubble p')].map((x) => x.textContent).join(' ')); button('Continue'); foot.querySelector('button').focus({ preventScroll: true }); }
       else {
         const again = tries.has(s.q.id);
         current = Z.question(s.q, { tag: again ? 'Try again' : tag ? tag(s.q) : '', onPick: (k) => {
           const right = k === 0; if (!again) S.answer(s.q, right); // only the first try counts for what you know
           if (!again) { asked++; if (right) { first++; combo++; } else { combo = 0; missed.push(s.q); } } else if (!right) combo = 0;
-          if (right) S.points(again ? 5 : 10); else if ((tries.get(s.q.id) || 0) < 2) queue.push(s);
+          if (right) { S.points(again ? 5 : 10); S.count('row', combo, true); } else if ((tries.get(s.q.id) || 0) < 2) queue.push(s);
           tries.set(s.q.id, (tries.get(s.q.id) || 0) + 1); S.save();
           shell.querySelector('.combo').textContent = combo >= 3 ? `${combo} in a row` : '';
           foot.className = right ? 'good' : 'bad';
-          foot.innerHTML = `<div class="feedback" role="status">${Z.gomo(right ? (combo >= 3 ? 'cheer' : 'happy') : 'think', 'small')}<div><strong>${Z.pick(right ? GOOD : BAD)}</strong><p>${s.q.w}</p><small>${Z.source(s.q)}</small></div></div><button type="button" class="btn go">Continue</button>`;
+          foot.innerHTML = `<div class="feedback" role="status">${Z.gomo(right ? (combo >= 3 ? 'cheer' : 'happy') : 'think', 'small')}<div><strong>${Z.pick(right ? GOOD : BAD)}</strong><p>${s.q.w}</p><small>${Z.source(s.q)}</small>${!right && Z.course.facts[s.q.k] ? `<p class="because"><b>Why?</b> ${Z.course.facts[s.q.k].why}</p>` : ''}</div></div><button type="button" class="btn go">Continue</button>`;
           next = step; foot.querySelector('button').onclick = () => step(); foot.querySelector('button').focus({ preventScroll: true });
         } });
         main.append(current); current.querySelector('h2').focus({ preventScroll: true });

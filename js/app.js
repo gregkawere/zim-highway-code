@@ -19,7 +19,9 @@
   const newBadges = () => S.badges().forEach((b, i) => setTimeout(() => toast(`${Z.icon('medal')}<span>New badge: <b>${b[1]}</b></span>`), i * 900));
 
   // ---- Learn
-  function nextLesson() { for (const u of C.units) for (let i = 0; i < u.lessons.length; i++) if (!done(u.t, i)) return { u, i }; return null; }
+  // Topics missed in the quick check come first
+  const inOrder = () => [...S.s.start.map(unit).filter(Boolean), ...C.units.filter((u) => !S.s.start.includes(u.t))];
+  function nextLesson() { for (const u of inOrder()) for (let i = 0; i < u.lessons.length; i++) if (!done(u.t, i)) return { u, i }; return null; }
   const daysLeft = () => { if (!S.s.test) return null; const d = Math.round((new Date(S.s.test + 'T00:00') - new Date(S.day() + 'T00:00')) / 864e5); return d >= 0 ? d : null; };
   function plan() { // what to do today
     const n = nextLesson(), due = S.due().length, d = daysLeft(), weak = C.units.filter((u) => S.seen(u.t) >= 6).sort((a, b) => S.skill(a.t) - S.skill(b.t))[0];
@@ -43,7 +45,7 @@
     const m = frame('learn', `<header class="hero">${hills()}<div class="herotext"><h1>${hello}</h1><p>${isNew ? 'I am Gomo. I will take you up the mountain, from your first road sign to 22 out of 25.' : d === 0 ? 'Your test is today. Breathe, read twice, and go.' : d ? `${plural(d, 'day')} to your test.` : 'Ready for the road?'}</p></div><div class="herogoat">${Z.gomo(isNew ? 'cheer' : goal >= 1 ? 'cheer' : 'happy')}</div></header>
       <div class="stats"><div><b>${S.streak()}</b><span>day streak</span></div><div><b>${S.s.xp}</b><span>points</span></div><div class="goal"><b>${S.today()}<small>/${S.s.goal}</small></b><span>today</span><i style="--p:${goal * 100}%"></i></div></div>
       <a class="next" href="${href}"><div><small>${isNew ? 'Start here' : 'Do this next'}</small><b>${title}</b><span>${sub}</span></div>${Z.icon('play')}</a>
-      ${isNew ? `<form class="setup"><h2>Make it yours</h2><label>Your name<input name="name" maxlength="24" autocomplete="given-name"></label><label>Test date, if you have one<input name="test" type="date" min="${S.day()}"></label><button class="btn">Save</button><p>This stays on your phone. No account needed.</p></form>` : ''}${units}
+      ${isNew ? `<a class="tile quick" href="#practice/check">${Z.icon('target')}<b>Know some of it already?</b><span>Take the quick check: 15 questions, one from each topic. Gomo then plans your lessons around what you missed.</span></a>` : `<section class="missions"><h2>Today’s missions</h2><ul>${S.missions().map((x) => `<li class="${x.done ? 'done' : ''}"><a href="${x.href === '#learn' ? (nxt ? `#lesson/${nxt.u.t}/${nxt.i}` : '#practise') : x.href}"><i>${x.done ? Z.icon('tick') : ''}</i><b>${x.text}</b><small>${x.done ? '+15 points' : `${x.now} of ${x.goal}`}</small></a></li>`).join('')}</ul></section>`}${isNew ? `<form class="setup"><h2>Make it yours</h2><label>Your name<input name="name" maxlength="24" autocomplete="given-name"></label><label>Test date, if you have one<input name="test" type="date" min="${S.day()}"></label><button class="btn">Save</button><p>This stays on your phone. No account needed.</p></form>` : ''}${units}
       <p class="fine">This is a free, independent study tool. It is not made or approved by VID, the Traffic Safety Council of Zimbabwe or the Ministry of Transport. Always study the official Highway Code too.</p>`, 'learn');
     const f = m.querySelector('.setup'); if (f) f.onsubmit = (e) => { e.preventDefault(); S.s.name = f.name.value.trim(); S.s.test = f.test.value; S.save(); learn(); };
   }
@@ -59,14 +61,14 @@
     l.items.forEach((id, n) => {
       const f = C.facts[id], p = C.pics[id];
       steps.push({ card: p ? `<div class="art big">${Z.pic(id)}</div><p class="fact"><b>${p.name}</b></p><p class="look">${p.look}.</p><div class="src"><small>Highway Code, page ${p.page}</small><button type="button" class="iconbtn say" aria-label="Read aloud">${Z.icon('sound')}</button></div>`
-        : `${SHOW[id] ? `<div class="art">${Z.pic(SHOW[id])}</div>` : n % 2 ? '' : `<div class="peek">${Z.gomo('happy')}</div>`}<p class="fact">${f.text}</p><div class="src"><small>Highway Code, ${f.page === 'cover' ? 'back cover' : 'page ' + f.page}</small><button type="button" class="iconbtn say" aria-label="Read aloud">${Z.icon('sound')}</button></div>` });
+        : `${SHOW[id] ? `<div class="art">${Z.pic(SHOW[id])}</div>` : ''}<p class="fact">${f.text}</p><div class="src"><small>Highway Code, ${f.page === 'cover' ? 'back cover' : 'page ' + f.page}</small><button type="button" class="iconbtn say" aria-label="Read aloud">${Z.icon('sound')}</button></div><div class="says">${Z.gomo(['happy', 'think'][n % 2])}<div class="bubble"><small>Gomo says why</small><p>${f.why}</p></div></div>` });
       const qs = Z.bank.filter((q) => q.k === id).sort((a, b) => a.d - b.d || Math.random() - 0.5);
       if (qs[0]) steps.push({ q: qs[0] }); if (cap > 1 && qs.length > 1) later.push({ q: Z.pick(qs.slice(1)) });
     });
     const scenes = l.lab === 'junction' ? Z.shuffle(Z.bank.filter((q) => q.sc && { 1: ['scene-open', 'scene-amber'], 2: ['scene-stop', 'scene-yield', 'scene-fourway'], 3: ['scene-circle'] }[i]?.includes(q.k))).slice(0, 4).map((q) => ({ q })) : [];
     steps.push(...Z.shuffle(later).slice(0, 5), ...scenes);
     Z.run(full(), { title: l.title, steps, onQuit: () => go('learn'), onEnd: ({ first, asked }) => {
-      const stars = first === asked ? 3 : first / asked >= 0.75 ? 2 : 1, key = `${t}.${i}`, had = S.s.lessons[key] || 0; S.s.lessons[key] = Math.max(had, stars); S.points(20); S.save();
+      const stars = first === asked ? 3 : first / asked >= 0.75 ? 2 : 1, key = `${t}.${i}`, had = S.s.lessons[key] || 0; S.s.lessons[key] = Math.max(had, stars); S.points(20); S.count('lesson');
       const nx = u.lessons[i + 1] ? `#lesson/${t}/${i + 1}` : `#test/${t}`;
       finish({ mood: stars === 3 ? 'cheer' : 'happy', title: stars === 3 ? 'No mistakes!' : 'Lesson finished', big: '★'.repeat(stars) + '☆'.repeat(3 - stars), text: `${first} of ${asked} right the first time.`, links: [[nx, u.lessons[i + 1] ? 'Next lesson' : 'Take the unit test'], ...(l.lab && labOf(l.lab) ? [[`#lab/${l.lab}`, `Try it: ${labOf(l.lab).title}`]] : []), ['#learn', 'Back to the road']] });
     } });
@@ -92,12 +94,13 @@
   function practise() {
     const due = S.due().length, bad = S.mistakes().length;
     frame('practise', `<h1>Practise</h1><p class="lead">Questions you miss come back sooner. Questions you know come back later.</p>
-      <div class="cards"><a class="tile main" href="#practice/smart">${Z.icon('target')}<b>Smart practice</b><span>${due ? `${due} ready to review, and your weak topics` : '15 questions chosen for you'}</span></a><a class="tile" href="#practice/mistakes" ${bad ? '' : 'aria-disabled="true"'}>${Z.icon('again')}<b>My mistakes</b><span>${bad ? plural(bad, 'question') : 'None yet'}</span></a><a class="tile" href="#practice/cars">${Z.icon('road')}<b>Which car goes first?</b><span>Junction questions</span></a><a class="tile" href="#practice/extra">${Z.icon('paper')}<b>Past-paper extras</b><span>${Z.extra.length} questions that are not in the Code</span></a><a class="tile" href="#signs">${Z.icon('sign')}<b>Road sign book</b><span>${Object.keys(C.pics).length} signs, signals and markings</span></a><a class="tile" href="notes.html">${Z.icon('book')}<b>The whole Code in notes</b><span>${Object.keys(C.facts).length} rules in simple words</span></a></div>
+      <div class="cards"><a class="tile main" href="#practice/smart">${Z.icon('target')}<b>Smart practice</b><span>${due ? `${due} ready to review, and your weak topics` : '15 questions chosen for you'}</span></a><a class="tile race" href="#race">${Z.gomo('cheer')}<b>Race Gomo</b><span>One minute, quick questions. First to the top wins.</span></a><a class="tile" href="#practice/mistakes" ${bad ? '' : 'aria-disabled="true"'}>${Z.icon('again')}<b>My mistakes</b><span>${bad ? plural(bad, 'question') : 'None yet'}</span></a><a class="tile" href="#practice/cars">${Z.icon('road')}<b>Which car goes first?</b><span>Junction questions</span></a><a class="tile" href="#practice/extra">${Z.icon('paper')}<b>Past-paper extras</b><span>${Z.extra.length} questions that are not in the Code</span></a><a class="tile" href="#signs">${Z.icon('sign')}<b>Road sign book</b><span>${Object.keys(C.pics).length} signs, signals and markings</span></a><a class="tile" href="notes.html">${Z.icon('book')}<b>The whole Code in notes</b><span>${Object.keys(C.facts).length} rules in simple words</span></a></div>
       <h2>By topic</h2><ul class="topics">${C.units.map((u) => { const n = S.seen(u.t), p = n ? Math.round(S.skill(u.t) * 100) : 0; return `<li><a href="#practice/${u.t}"><span class="ts">${Z.pic(BADGE[u.t])}</span><span class="tt"><b>${u.title}</b><span class="meter"><i style="width:${p}%"></i></span></span><small>${n ? p + '%' : 'New'}</small></a></li>`; }).join('')}</ul>`);
   }
   function practice(kind) {
     let qs, tag;
     if (kind === 'extra') { qs = Z.shuffle(Z.extra).slice(0, 15); tag = () => 'Past papers'; }
+    else if (kind === 'check') qs = Z.shuffle(C.units.map((u) => Z.pick(Z.bank.filter((q) => q.t === u.t && !q.sc && q.d < 3))));
     else if (kind === 'cars') qs = Z.shuffle(Z.bank.filter((q) => q.sc)).slice(0, 15);
     else if (kind === 'mistakes') { qs = Z.shuffle(S.mistakes()).slice(0, 15); if (!qs.length) return go('practise'); }
     else if (unit(kind)) qs = [...Z.shuffle(Z.bank.filter((q) => q.t === kind && !(S.s.q[q.id] || [])[0])), ...Z.shuffle(Z.bank.filter((q) => q.t === kind))].filter((q, i, a) => a.indexOf(q) === i).slice(0, 15);
@@ -105,7 +108,32 @@
       qs = Z.shuffle(S.due()).slice(0, 8); const have = new Set(qs), w = C.units.map((u) => ({ t: u.t, x: (1.05 - S.skill(u.t)) ** 2 * (S.seen(u.t) || S.s.xp === 0 ? 1 : 0.5) }));
       while (qs.length < 15) { let r = Math.random() * w.reduce((a, b) => a + b.x, 0); const t = (w.find((x) => (r -= x.x) <= 0) || w[0]).t; const q = Z.pick(Z.bank.filter((x) => x.t === t)); if (!have.has(q)) { have.add(q); qs.push(q); } }
     }
-    Z.run(full(), { title: 'Practice', steps: qs.map((q) => ({ q })), tag, onQuit: () => go('practise'), onEnd: ({ first, asked, missed }) => finish({ mood: first / asked > 0.85 ? 'cheer' : 'happy', title: 'Practice done', big: `${first} of ${asked}`, text: missed.length ? 'The ones you missed will come back soon.' : 'Every one right the first time.', extra: review(missed), links: [[`#practice/${kind}?${Date.now()}`, 'Practise again'], ['#practise', 'Done']] }) });
+    Z.run(full(), { title: 'Practice', steps: qs.map((q) => ({ q })), tag, onQuit: () => go(kind === 'check' ? 'learn' : 'practise'), onEnd: ({ first, asked, missed }) => {
+      if (kind === 'check') {
+        S.s.start = C.units.map((u) => u.t).filter((t) => missed.some((q) => q.t === t)); S.save(); const nx = nextLesson();
+        return finish({ mood: 'cheer', title: 'Your plan is ready', big: `${first} of ${asked}`, text: missed.length ? 'Your lessons now start with the topics you missed.' : 'You already know a lot. Try a mock exam to be sure.', extra: missed.length ? `<ul class="topics small">${S.s.start.map((t) => `<li><span class="tt"><b>${unit(t).title}</b></span></li>`).join('')}</ul>${review(missed)}` : '', links: missed.length && nx ? [[`#lesson/${nx.u.t}/${nx.i}`, 'Start my first lesson'], ['#learn', 'See the road']] : [['#exams', 'Take a mock exam'], ['#learn', 'See the road']] });
+      }
+      finish({ mood: first / asked > 0.85 ? 'cheer' : 'happy', title: 'Practice done', big: `${first} of ${asked}`, text: missed.length ? 'The ones you missed will come back soon.' : 'Every one right the first time.', extra: review(missed), links: [[`#practice/${kind}?${Date.now()}`, 'Practise again'], ['#practise', 'Done']] });
+    } });
+  }
+  /* Race: 60 seconds up the mountain. Each right answer is one step. Gomo gets faster every time you beat him. */
+  const TOP = 12;
+  function race() {
+    const root = full(), pace = Math.max(3, 6.5 - S.s.race * 0.35), pool = Z.shuffle(Z.bank.filter((q) => !q.sc && q.d === 1 && q.q.length < 90 && q.o.every((o) => o.length < 48))); let me = 0, n = 0, t0, over = false;
+    root.append(el(`<div class="labrun race"><header><a class="iconbtn" href="#practise" aria-label="Stop the race">${Z.icon('x')}</a><h1>Race Gomo</h1><span class="clock" role="timer">60</span></header><div class="hill"><svg viewBox="0 0 360 150" aria-hidden="true"><path d="M0 0h360v150H0z" fill="#ffd98a"/><path d="M0 150L330 22l30 20v108z" fill="#a34a06"/><path d="M0 150L330 40l30 16v94z" fill="#6d9a4c"/><path d="M330 22V2l20 6-20 6" fill="#c21d27" stroke="#231a14" stroke-width="2"/></svg><span class="climb goat" title="Gomo">${Z.gomo('happy')}</span><span class="climb you">You</span></div><main><div class="labintro"><p class="lead">You have 60 seconds. ${TOP} right answers take you to the flag. Gomo takes a step every ${+pace.toFixed(1)} seconds. After a wrong answer you wait a moment, so read before you tap.</p><button type="button" class="btn go">Start</button></div></main></div>`));
+    const main = root.querySelector('main'), ck = root.querySelector('.clock'), put = (c, k) => { const p = Math.min(1, k / TOP), e = root.querySelector(c); e.style.left = 4 + p * 80 + '%'; e.style.bottom = 2 + p * 70 + '%'; };
+    put('.goat', 0); put('.you', 0);
+    const end = (why) => {
+      if (over) return; over = true; clearInterval(clock); const won = me >= TOP; if (won) S.s.race++; S.points(me * 3 + (won ? 20 : 0)); S.count('race');
+      finish({ mood: won ? 'happy' : 'cheer', title: won ? 'You beat the goat!' : why, big: `${me} right`, text: won ? `You reached the flag in ${Math.round((Date.now() - t0) / 1000)} seconds. Next time Gomo climbs faster.` : 'Goats are good on mountains. Try again.', links: [[`#race?${Date.now()}`, 'Race again'], ['#practise', 'Done']] });
+    };
+    const ask = () => {
+      if (over || !main.isConnected) return; const q = pool[n++ % pool.length]; main.innerHTML = '';
+      const box = Z.question(q, { onPick: (k) => { if (k === 0) { me++; put('.you', me); } if (me >= TOP) return setTimeout(end, 350); setTimeout(ask, k === 0 ? 300 : 1800); } });
+      main.append(box); Z.onkey = (k) => box.key(k); box.querySelector('h2').focus({ preventScroll: true });
+    };
+    const b = root.querySelector('.go'); b.focus({ preventScroll: true });
+    b.onclick = () => { t0 = Date.now(); clock = setInterval(() => { if (!ck.isConnected) return clearInterval(clock); const t = (Date.now() - t0) / 1000, g = Math.floor(t / pace); ck.textContent = Math.max(0, Math.ceil(60 - t)); ck.classList.toggle('low', t > 50); put('.goat', g); if (me >= TOP) return; if (g >= TOP) end('Gomo got there first'); else if (t >= 60) end('Time is up'); }, 200); ask(); };
   }
   const GROUPS = { control: 'Stop and yield', command: 'Commands: you must', prohibition: 'Prohibitions: you may not', reservation: 'Reservations and areas', derestriction: 'End of a rule', warning: 'Warnings', guidance: 'Guidance', light: 'Traffic lights', marking: 'Road markings', hand: 'Driver and rider hand signals', police: 'Police signals', plate: 'Small plates below a main sign' };
   function signs() {
@@ -123,7 +151,7 @@
     const root = full(); root.append(el(`<div class="labrun"><header><a class="iconbtn" href="#labs" aria-label="Back to labs">${Z.icon('x')}</a><h1>${l.title}</h1></header><main><div class="labintro"><div class="goatbig">${Z.gomo(id === 'drive' ? 'drive' : 'happy')}</div><p class="lead">${l.text}</p><div class="law"><small>The rule, page ${l.page}</small><p>${l.why}</p></div><button type="button" class="btn go">Start</button></div></main></div>`));
     const m = root.querySelector('main'), b = m.querySelector('.go'); b.focus({ preventScroll: true });
     b.onclick = () => { m.innerHTML = '<div class="labbody"></div>'; l.run(m.firstChild, (good, n) => {
-      Z.onkey = null; const old = S.s.labs[id]; if (!old || good / n > old[0] / old[1]) S.s.labs[id] = [good, n]; S.points(good * 5); S.save(); const p = good / n;
+      Z.onkey = null; const old = S.s.labs[id]; if (!old || good / n > old[0] / old[1]) S.s.labs[id] = [good, n]; S.points(good * 5); S.count('lab'); const p = good / n;
       finish({ mood: p === 1 ? 'cheer' : p > 0.6 ? 'happy' : 'think', title: p === 1 ? 'Perfect' : 'Lab done', big: `${good} of ${n}`, text: l.why, links: [[`#lab/${id}?${Date.now()}`, 'Do it again'], ['#labs', 'More labs']] });
     }); };
   }
@@ -196,11 +224,13 @@
     m.querySelector('.danger').onclick = () => { if (confirm('Erase all your progress on this phone? This cannot be undone.')) { S.reset(); me(); } };
   }
 
+  Z.onMission = (m) => toast(`${Z.icon('medal')}<span>Mission done: <b>${m.text}</b>. +15 points</span>`);
+
   // ---- Which screen?
   const go = (v) => { location.hash = '#' + v; };
   function route() {
     clearInterval(clock); const [v = 'learn', a, b] = location.hash.slice(1).split('?')[0].split('/'); view = v || 'learn';
-    if (view === 'lesson') lesson(a, +b); else if (view === 'test') unitTest(a); else if (view === 'practice') practice(a); else if (view === 'lab') labScreen(a); else if (view === 'exam') startExam(a);
+    if (view === 'lesson') lesson(a, +b); else if (view === 'test') unitTest(a); else if (view === 'practice') practice(a); else if (view === 'lab') labScreen(a); else if (view === 'exam') startExam(a); else if (view === 'race') race();
     else ({ learn, practise, labs, exams, me, signs }[view] || learn)();
     document.title = ({ practise: 'Practise', labs: 'Labs', exams: 'Mock exams', me: 'My progress', signs: 'Road sign book' }[view] ? { practise: 'Practise', labs: 'Labs', exams: 'Mock exams', me: 'My progress', signs: 'Road sign book' }[view] + ' | ' : '') + 'Zim Highway Code';
   }
